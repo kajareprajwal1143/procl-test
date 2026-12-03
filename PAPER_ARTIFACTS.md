@@ -263,7 +263,16 @@ That earlier round had also already revised the headline row these tables feed:
 over five seeds, ProCL context + audio falls to 69.61 ± 1.33 W-F1 — below
 SPCL-CL-ERC's 69.74 — while context + audio + visual holds at 70.13 ± 0.74. §5.1
 and the conclusion state a +1.11 margin for context + audio over SPCL-CL-ERC;
-seed 42 here gives +0.20 and the five-seed mean gives −0.13. See `AUDIT.md`.
+seed 42 here gives +0.20 and the five-seed mean gives −0.13.
+
+Rebuilt on context + A/V, the claim becomes 70.36 accuracy / 70.14 W-F1, **+0.40**
+over SPCL-CL-ERC and +1.00 over CBERL, with the PRC-Emo shortfall at 0.67
+accuracy / 1.81 W-F1 and the MELD shortfalls at 5.86 (PRC-Emo) and 2.67
+(SPCL-CL-ERC). Those eight values all reproduce here, and the +0.40 at seed 42
+agrees with +0.39 at the five-seed mean, so the smaller margin is the one that
+survives repetition. `AUDIT.md` carries the replacement sentences, including the
+one MELD claim that inverts and so needs rewording rather than renumbering;
+`scripts/verify_paper_tables.py` checks them as section `S5.1-fix`.
 
 Figure 2's silhouettes come from separate single-seed runs, as
 `results/summary/geometry.json` and `scripts/figure3_geometry.py` already record;

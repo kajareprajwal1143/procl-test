@@ -124,8 +124,73 @@ which set is used:
 | five-seed mean (earlier round's re-run) | 69.61 ± 1.33 | **−0.13** |
 
 §5.1 and the conclusion both state the +1.11. Nothing in this repository supports
-it, and the five-seed figure reverses its sign. Flagged here because it is a
-superiority claim, not a rounding difference; the fix is the authors' to make.
+it, and the five-seed figure reverses its sign.
+
+### The corrected claim, on context + A/V
+
+Rebuilding the claim on **context + audio + visual** — the row the earlier round
+concluded should be the headline — gives numbers this repository does support.
+`scripts/verify_paper_tables.py` checks all of them (section `S5.1-fix`, 8/8):
+
+| Quantity | As printed (ctx + A) | Corrected (ctx + A/V) |
+|---|---|---|
+| IEMOCAP accuracy | 70.98 | **70.36** |
+| IEMOCAP W-F1 | 70.85 | **70.14** |
+| margin over SPCL-CL-ERC (69.74), W-F1 | +1.11 | **+0.40** |
+| margin over CBERL (69.36), accuracy | +1.62 | **+1.00** |
+| shortfall vs PRC-Emo, accuracy | 0.05 | **0.67** |
+| shortfall vs PRC-Emo, W-F1 | 1.10 | **1.81** |
+| MELD shortfall vs PRC-Emo, W-F1 | 4.57 | **5.86** |
+| MELD shortfall vs SPCL-CL-ERC, W-F1 | 1.38 | **2.67** |
+
+The margin shrinks, but it becomes a claim that survives repetition: over five
+seeds ctx + A/V is 70.13 ± 0.74 W-F1, so the +0.40 at seed 42 and the +0.39 at
+the five-seed mean agree. The printed ctx + A row does the opposite — +1.11 at
+its own value, +0.20 on this repository's artifact, −0.13 across five seeds.
+
+**Replacement text.** §5.1, second paragraph, first sentence — as printed:
+
+> In Table 4, adapted ProCL reaches 70.85 W-F1 on IEMOCAP (+1.11 over
+> SPCL-CL-ERC) and 70.98 accuracy (+1.62 over CBERL); with a frozen encoder,
+> context raises W-F1 from 53.63 to 65.54 and audio adds 1.20.
+
+corrected:
+
+> In Table 4, adapted ProCL reaches 70.14 W-F1 on IEMOCAP (+0.40 over
+> SPCL-CL-ERC) and 70.36 accuracy (+1.00 over CBERL); with a frozen encoder,
+> context raises W-F1 from 52.37 to 66.50 and audio adds 0.52.
+
+Conclusion — as printed:
+
+> ProCL reaches 70.98 accuracy and 70.85 W-F1 on IEMOCAP, 1.11 above the best
+> discriminative system and within 0.05 accuracy and 1.10 W-F1 of PRC-Emo; on
+> MELD it trails PRC-Emo by 4.57 and SPCL-CL-ERC by 1.38.
+
+corrected:
+
+> ProCL reaches 70.36 accuracy and 70.14 W-F1 on IEMOCAP, 0.40 above the best
+> discriminative system and within 0.67 accuracy and 1.81 W-F1 of PRC-Emo; on
+> MELD it trails PRC-Emo by 5.86 and SPCL-CL-ERC by 2.67.
+
+**One sentence inverts, and needs rewriting rather than renumbering.** §5.1 also
+says that on MELD "adapted ProCL exceeds every frozen variant in W-F1 (65.87 vs.
+at most 64.41) but not in accuracy (65.10 vs. up to 66.59)". On ctx + A/V the
+first half is no longer true: adapted reaches **64.58** W-F1 against a best
+frozen variant of **64.71**. The accuracy half still holds (63.49 vs up to
+66.44). A faithful replacement:
+
+> On MELD, adapted ProCL neither exceeds the best frozen variant in W-F1 (64.58
+> vs 64.71) nor in accuracy (63.49 vs 66.44), so on this corpus adaptation buys
+> minority recall without a headline gain.
+
+Adjacent figure in the same sentence: "CBERL by 1.19 accuracy" is **1.34** against
+this repository's best MELD ProCL accuracy (66.44).
+
+**Not applied to the paper.** The paper is not in this repository and its LaTeX
+source is not available here, so these are stated for the authors to apply.
+Switching the headline row also means Table 4's last row should become the
+context + A/V configuration, or the text should cite Table 11, which already
+carries 70.14 / 64.58 from the current campaign.
 
 **Figure 2** is already explained inside the repository:
 `results/summary/geometry.json` records that the printed silhouettes "came from

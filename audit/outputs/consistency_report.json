@@ -45,6 +45,12 @@
   "S5.3": {
    "match": 2
   },
+  "S5.1": {
+   "MISMATCH": 6
+  },
+  "S5.1-fix": {
+   "match": 8
+  },
   "F2": {
    "MISMATCH": 4
   }
@@ -3707,6 +3713,146 @@
    "paper": 19,
    "repo": 19,
    "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "W-F1 margin over SPCL-CL-ERC",
+   "column": "as printed (ctx+A)",
+   "paper": 1.11,
+   "repo": 0.2017112306895683,
+   "delta": -0.9082887693104318,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "Acc margin over CBERL",
+   "column": "as printed (ctx+A)",
+   "paper": 1.62,
+   "repo": 0.6338385705483773,
+   "delta": -0.9861614294516228,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "accuracy shortfall vs PRC-Emo",
+   "column": "as printed (ctx+A)",
+   "paper": 0.05,
+   "repo": 1.0361614294516244,
+   "delta": 0.9861614294516243,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "W-F1 shortfall vs PRC-Emo",
+   "column": "as printed (ctx+A)",
+   "paper": 1.1,
+   "repo": 2.0082887693104396,
+   "delta": 0.9082887693104396,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "MELD shortfall vs PRC-Emo",
+   "column": "as printed (ctx+A)",
+   "paper": 4.57,
+   "repo": 6.453643033651041,
+   "delta": 1.8836430336510404,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1",
+   "row": "MELD shortfall vs SPCL-CL-ERC",
+   "column": "as printed (ctx+A)",
+   "paper": 1.38,
+   "repo": 3.263643033651043,
+   "delta": 1.883643033651043,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "W-F1 margin over SPCL-CL-ERC",
+   "column": "corrected (ctx+A/V)",
+   "paper": 0.4,
+   "repo": 0.3957944733378156,
+   "delta": -0.004205526662184433,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "Acc margin over CBERL",
+   "column": "corrected (ctx+A/V)",
+   "paper": 1.0,
+   "repo": 1.0035243376463399,
+   "delta": 0.003524337646339859,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "accuracy shortfall vs PRC-Emo",
+   "column": "corrected (ctx+A/V)",
+   "paper": 0.67,
+   "repo": 0.6664756623536618,
+   "delta": -0.0035243376463381937,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "W-F1 shortfall vs PRC-Emo",
+   "column": "corrected (ctx+A/V)",
+   "paper": 1.81,
+   "repo": 1.8142055266621924,
+   "delta": 0.004205526662192316,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "MELD shortfall vs PRC-Emo",
+   "column": "corrected (ctx+A/V)",
+   "paper": 5.86,
+   "repo": 5.857923729693368,
+   "delta": -0.0020762703066319332,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "MELD shortfall vs SPCL-CL-ERC",
+   "column": "corrected (ctx+A/V)",
+   "paper": 2.67,
+   "repo": 2.6679237296933707,
+   "delta": -0.0020762703066292687,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "best frozen MELD W-F1",
+   "column": "max over frozen rows",
+   "paper": 64.71,
+   "repo": 64.71072007424043,
+   "delta": 0.0007200742404336324,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.1-fix",
+   "row": "adapted ctx+A/V MELD W-F1",
+   "column": "below that maximum",
+   "paper": 64.58,
+   "repo": 64.58207627030663,
+   "delta": 0.002076270306631045,
    "verdict": "match",
    "error": null
   },

@@ -396,6 +396,58 @@ for ds, tag, ch, pairs in [
         add("S5.7", f"{ds.upper()}/{ch}", f"{gold}->{new}", cnt,
             lambda d=ds, t=tag, g=gold, n=new: corruption(d, t, g, n))
 
+# ---- Section 5.1 / conclusion: the derived margins the prose states
+# Published baselines exactly as Tables 3 and 4 print them (quoted, not recomputed).
+SPCL_I, SPCL_M = 69.74, 67.25
+CBERL_IA, CBERL_MA, CBERL_MW = 69.36, 67.78, 66.89
+PRC_IA, PRC_IW, PRC_MW = 71.03, 71.95, 70.44
+
+def _iem(tag):  return procl(f"procl__iemocap__{tag}__seed42")
+def _meld(tag): return procl(f"procl__meld__{tag}__seed42")
+
+# As printed, every one of these is built on the context + audio row (70.98 / 70.85),
+# which is the earlier submission's value; the artifact gives 69.99 / 69.94.
+for label, printed, fn in [
+    ("W-F1 margin over SPCL-CL-ERC",      +1.11,
+     lambda: _iem("adapted_proto__ctx_aud")["wf1"] - SPCL_I),
+    ("Acc margin over CBERL",             +1.62,
+     lambda: _iem("adapted_proto__ctx_aud")["acc"] - CBERL_IA),
+    ("accuracy shortfall vs PRC-Emo",      0.05,
+     lambda: PRC_IA - _iem("adapted_proto__ctx_aud")["acc"]),
+    ("W-F1 shortfall vs PRC-Emo",          1.10,
+     lambda: PRC_IW - _iem("adapted_proto__ctx_aud")["wf1"]),
+    ("MELD shortfall vs PRC-Emo",          4.57,
+     lambda: PRC_MW - _meld("adapted_proto__ctx_aud")["wf1"]),
+    ("MELD shortfall vs SPCL-CL-ERC",      1.38,
+     lambda: SPCL_M - _meld("adapted_proto__ctx_aud")["wf1"]),
+]:
+    add("S5.1", label, "as printed (ctx+A)", printed, fn)
+
+# The same margins rebuilt on context + audio + visual, which is what the
+# earlier round concluded should be the headline. These are the target values.
+for label, expect, fn in [
+    ("W-F1 margin over SPCL-CL-ERC",      +0.40,
+     lambda: _iem("adapted_proto__ctx_aud_vis")["wf1"] - SPCL_I),
+    ("Acc margin over CBERL",             +1.00,
+     lambda: _iem("adapted_proto__ctx_aud_vis")["acc"] - CBERL_IA),
+    ("accuracy shortfall vs PRC-Emo",      0.67,
+     lambda: PRC_IA - _iem("adapted_proto__ctx_aud_vis")["acc"]),
+    ("W-F1 shortfall vs PRC-Emo",          1.81,
+     lambda: PRC_IW - _iem("adapted_proto__ctx_aud_vis")["wf1"]),
+    ("MELD shortfall vs PRC-Emo",          5.86,
+     lambda: PRC_MW - _meld("adapted_proto__ctx_aud_vis")["wf1"]),
+    ("MELD shortfall vs SPCL-CL-ERC",      2.67,
+     lambda: SPCL_M - _meld("adapted_proto__ctx_aud_vis")["wf1"]),
+]:
+    add("S5.1-fix", label, "corrected (ctx+A/V)", expect, fn)
+
+# The MELD frozen-variant comparison inverts under the corrected row.
+add("S5.1-fix", "best frozen MELD W-F1", "max over frozen rows", 64.71,
+    lambda: max(_meld("frozen_head__" + t)["wf1"]
+                for t in ("target","ctx","ctx_vis","ctx_aud","ctx_aud_vis")))
+add("S5.1-fix", "adapted ctx+A/V MELD W-F1", "below that maximum", 64.58,
+    lambda: _meld("adapted_proto__ctx_aud_vis")["wf1"])
+
 # ---- Figure 2: cosine silhouettes in the full 4096-d space
 def silhouette(ds, cfg):
     d = json.load(open(os.path.join(REPO, "results", "summary", "geometry.json")))
@@ -445,13 +497,14 @@ def main():
         per_table.setdefault(table, Counter())[verdict] += 1
 
     order = ["T2","T3","T4","T5","T6","T7","T8","T9","T10","T11","T13","T16",
-             "S5.3","S5.7","F2"]
+             "S5.1","S5.1-fix","S5.3","S5.7","F2"]
     name = {"T2":"Table 2  dataset statistics","T3":"Table 3  generative ERC results",
             "T4":"Table 4  ProCL vs discriminative","T5":"Table 5  published systems",
             "T6":"Table 6  input-swap control","T7":"Table 7  two-axis ablation",
             "T8":"Table 8  McNemar deltas","T9":"Table 9  component ablation",
             "T10":"Table 10 per-class metrics","T11":"Table 11 weighted/macro F1",
             "T13":"Table 13 cohort analysis","T16":"Table 16 channel gains",
+            "S5.1":"Sec 5.1  margins, as printed","S5.1-fix":"Sec 5.1  margins on ctx+A/V",
             "S5.3":"Sec 5.3  articulation AUs","S5.7":"Sec 5.7  error analysis",
             "F2":"Fig. 2   representation geometry"}
 

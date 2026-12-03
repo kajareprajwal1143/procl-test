@@ -80,12 +80,14 @@ TNAME = OrderedDict([
  ("T8","Table 8 - McNemar deltas"), ("T9","Table 9 - component ablation"),
  ("T10","Table 10 - per-class metrics"), ("T11","Table 11 - weighted / macro F1"),
  ("T13","Table 13 - cohort analysis"), ("T16","Table 16 - channel gains"),
+ ("S5.1","Sec 5.1 - margins, as printed"), ("S5.1-fix","Sec 5.1 - margins on ctx + A/V"),
  ("S5.3","Sec 5.3 - articulation AUs"), ("S5.7","Sec 5.7 - error analysis"),
  ("F2","Fig. 2 - representation geometry"),
 ])
 MAIN = {"T3":"1","T4":"2","T5":"3","T6":"4","T7":"5","T9":"6","T10":"7",
         "T12":"8","T14":"9","T2":"-","T8":"S5.3 text","T11":"S5.4 text",
-        "T13":"S5.6 text","T16":"S5.6 text","S5.3":"-","S5.7":"-","F2":"Fig. 2"}
+        "T13":"S5.6 text","T16":"S5.6 text","S5.1":"S5.1 text","S5.1-fix":"S5.1 text",
+        "S5.3":"-","S5.7":"-","F2":"Fig. 2"}
 
 tot = {"match":0, "match (rounding)":0, "MISMATCH":0, "MISSING":0}
 for c in summary.values():
@@ -297,8 +299,38 @@ S += [grid([[Paragraph(x, CELLB) if i==0 else Paragraph(x, CELL) for x in row]
             for i,row in enumerate(marg)], [66*mm, 30*mm, 38*mm],
            align={1:"RIGHT",2:"RIGHT"}), Spacer(1,2*mm),
       P("Section 5.1 and the conclusion both state the +1.11. Nothing in this repository supports it, and the "
-        "five-seed figure reverses its sign. Noted here because it is a superiority claim rather than a "
-        "rounding difference; the fix is the authors' to make.", BODY)]
+        "five-seed figure reverses its sign.", BODY)]
+
+S += [P("4.5&nbsp;&nbsp;The corrected claim, on context + A/V", H3),
+      P("Rebuilt on context + audio + visual &ndash; the row the earlier round concluded should be the "
+        "headline &ndash; every figure is one this repository supports. All eight are machine-checked "
+        "(section <tt>S5.1-fix</tt> of the verdict table, 8/8).", BODY)]
+fix = [["Quantity", "As printed (ctx + A)", "Corrected (ctx + A/V)"],
+ ["IEMOCAP accuracy", "70.98", "70.36"],
+ ["IEMOCAP W-F1", "70.85", "70.14"],
+ ["margin over SPCL-CL-ERC (69.74), W-F1", "+1.11", "+0.40"],
+ ["margin over CBERL (69.36), accuracy", "+1.62", "+1.00"],
+ ["shortfall vs PRC-Emo, accuracy", "0.05", "0.67"],
+ ["shortfall vs PRC-Emo, W-F1", "1.10", "1.81"],
+ ["MELD shortfall vs PRC-Emo, W-F1", "4.57", "5.86"],
+ ["MELD shortfall vs SPCL-CL-ERC, W-F1", "1.38", "2.67"],
+]
+S += [grid([[Paragraph(x, CELLB) if i==0 else Paragraph(x, CELL) for x in row]
+            for i,row in enumerate(fix)], [74*mm, 34*mm, 34*mm],
+           align={1:"RIGHT",2:"RIGHT"}), Spacer(1,2*mm),
+      P("The margin shrinks but becomes a claim that survives repetition: ctx + A/V is 70.13 &plusmn; 0.74 "
+        "W-F1 over five seeds, so +0.40 at seed 42 and +0.39 at the five-seed mean agree. The printed "
+        "ctx + A row does the opposite &ndash; +1.11 at its own value, +0.20 on this repository's artifact, "
+        "&minus;0.13 across five seeds.", BODY),
+      P("<b>One sentence inverts and needs rewriting, not renumbering.</b> Section 5.1 also states that on "
+        "MELD adapted ProCL &ldquo;exceeds every frozen variant in W-F1 (65.87 vs. at most 64.41)&rdquo;. On "
+        "ctx + A/V adapted reaches <b>64.58</b> against a best frozen variant of <b>64.71</b>, so that half "
+        "is no longer true; the accuracy half still holds (63.49 vs up to 66.44). <tt>AUDIT.md</tt> carries "
+        "the replacement sentences for both passages.", BODY),
+      P("Not applied to the paper: it is not in this repository and its LaTeX source is not available here. "
+        "Switching the headline row also means Table 4's last row should become the context + A/V "
+        "configuration, or the text should cite Table 11, which already carries 70.14 / 64.58 from the "
+        "current campaign.", NOTE)]
 
 S += [PageBreak()]
 
