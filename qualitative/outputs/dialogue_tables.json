@@ -1,0 +1,856 @@
+{
+ "iemocap": {
+  "dataset": "iemocap",
+  "dialogue": "Ses05M_script03_1",
+  "n_dialogue_rows": 9,
+  "seeds": [
+   42
+  ],
+  "cond": "ctx_aud_vis",
+  "rows": [
+   {
+    "index": 804,
+    "utt": 0,
+    "speaker": "WILLIAM",
+    "text": "I wonder.",
+    "gold": "excited",
+    "audio": "low-pitched, stable speech with moderate energy, shaky voice, clear tone, and moderate background noise.",
+    "visual": "Upper lip raiser 1.11, Lip corner puller 1.04, Jaw drop 0.80",
+    "cohorts": [
+     "short generic turn",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 3,
+    "procl_only": true,
+    "beats_all": true
+   },
+   {
+    "index": 805,
+    "utt": 1,
+    "speaker": "ELIZABETH",
+    "text": "what, Nobody knows we are here except Freda and she wouldn't ring up.",
+    "gold": "excited",
+    "audio": "high-pitched, stable speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Jaw drop 3.11, Lips part 2.19, Dimpler 1.81, Cheek raiser 1.36",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 806,
+    "utt": 2,
+    "speaker": "ELIZABETH",
+    "text": "What do we do?",
+    "gold": "excited",
+    "audio": "high-pitched, moderately expressive speech with low energy, slightly unstable voice, clear tone, and minimal background noise.",
+    "visual": "Chin raiser 1.97, Lid tightener 1.78, Lip corner depressor 1.49, Dimpler 1.42",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 1,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 807,
+    "utt": 3,
+    "speaker": "WILLIAM",
+    "text": "We're all right, aren't we, darling, whatever happens?",
+    "gold": "neutral",
+    "audio": "low-pitched, stable speech with high energy, shaky voice, rough tone, and noticeable background noise.",
+    "visual": "Dimpler 1.00, Inner brow raiser 0.95, Lip corner puller 0.88, Chin raiser 0.87",
+    "cohorts": [
+     "emotional shift",
+     "neutral gold"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 1,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 808,
+    "utt": 4,
+    "speaker": "ELIZABETH",
+    "text": "Now and always, my sweet.",
+    "gold": "excited",
+    "audio": "high-pitched, highly expressive speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Lip corner puller 1.85, Lip corner depressor 1.66, Lid tightener 1.26, Dimpler 1.23",
+    "cohorts": [
+     "emotional shift",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "gen": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 3,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 809,
+    "utt": 5,
+    "speaker": "WILLIAM",
+    "text": "I don't care then.",
+    "gold": "excited",
+    "audio": "low-pitched, stable speech with high energy, shaky voice, rough tone, and noticeable background noise.",
+    "visual": "Lip corner puller 2.61, Cheek raiser 1.60, Dimpler 1.40, Lid tightener 1.23",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 1,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 810,
+    "utt": 6,
+    "speaker": "ELIZABETH",
+    "text": "It was bound to happen sooner or later.",
+    "gold": "excited",
+    "audio": "moderate-pitched, stable speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Chin raiser 2.04, Jaw drop 1.84, Brow lowerer 1.53, Lip corner puller 1.10",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 811,
+    "utt": 7,
+    "speaker": "ELIZABETH",
+    "text": "Oh, it sent shivers up my spine.",
+    "gold": "excited",
+    "audio": "high-pitched, moderately expressive speech with moderate energy, shaky voice, slightly rough tone, and moderate background noise.",
+    "visual": "Jaw drop 2.02, Cheek raiser 1.44, Lips part 1.24, Dimpler 1.22",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 0,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 812,
+    "utt": 8,
+    "speaker": "WILLIAM",
+    "text": "Oh, what shall we do if they suddenly walk in on us.",
+    "gold": "excited",
+    "audio": "moderate-pitched, highly expressive speech with high energy, slightly unstable voice, rough tone, and noticeable background noise.",
+    "visual": "Lip corner puller 2.88, Cheek raiser 1.90, Dimpler 1.69, Upper lip raiser 1.38",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "excited",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "happy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 1,
+    "procl_only": false,
+    "beats_all": false
+   }
+  ]
+ },
+ "meld": {
+  "dataset": "meld",
+  "dialogue": "1211",
+  "n_dialogue_rows": 9,
+  "seeds": [
+   42
+  ],
+  "cond": "ctx_aud_vis",
+  "rows": [
+   {
+    "index": 517,
+    "utt": 0,
+    "speaker": "Chandler",
+    "text": "Hey!",
+    "gold": "joy",
+    "audio": "low-pitched, stable speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Upper lip raiser 3.91, Lip corner puller 2.91, Cheek raiser 2.12, Chin raiser 1.38",
+    "cohorts": [
+     "short generic turn",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "surprise",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 518,
+    "utt": 1,
+    "speaker": "Monica",
+    "text": "Hey!",
+    "gold": "joy",
+    "audio": "low-pitched, stable speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Lid tightener 1.66, Lips part 1.40, Lip tightener 1.28, Brow lowerer 1.07",
+    "cohorts": [
+     "emotional continuation",
+     "short generic turn",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 0,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 519,
+    "utt": 2,
+    "speaker": "Chandler",
+    "text": "Let me tell you about this chick I scored with last night! Oh no wait a minute that was you!",
+    "gold": "joy",
+    "audio": "moderate-pitched, moderately expressive speech with high energy, slightly unstable voice, slightly rough tone, and noticeable background noise.",
+    "visual": "Upper lip raiser 3.66, Lip corner puller 3.03, Cheek raiser 2.13, Lid tightener 1.44",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "surprise",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "surprise",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 520,
+    "utt": 3,
+    "speaker": "Monica",
+    "text": "Hey, check me out, I\u0092m a slut!",
+    "gold": "joy",
+    "audio": "high-pitched, moderately expressive speech with high energy, slightly unstable voice, clear tone, and noticeable background noise.",
+    "visual": "Chin raiser 3.45, Jaw drop 2.81, Lip stretcher 2.47, Inner brow raiser 1.88",
+    "cohorts": [
+     "emotional continuation",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "anger",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "gen": {
+      "label": "joy",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "disgust",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "disgust",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 521,
+    "utt": 4,
+    "speaker": "Chandler",
+    "text": "So you uh, want to do something tonight?",
+    "gold": "neutral",
+    "audio": "moderate-pitched, moderately expressive speech with high energy, slightly unstable voice, slightly rough tone, and noticeable background noise.",
+    "visual": "Lips part 2.75, Lip corner puller 2.70, Brow lowerer 2.42, Cheek raiser 2.22",
+    "cohorts": [
+     "emotional shift",
+     "neutral gold"
+    ],
+    "systems": {
+     "procl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 0,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 522,
+    "utt": 5,
+    "speaker": "Monica",
+    "text": "Oh I can\u0092t. Dr. Roger is coming over again.",
+    "gold": "neutral",
+    "audio": "moderate-pitched, highly expressive speech with high energy, stable voice, clear tone, and moderate background noise.",
+    "visual": "Dimpler 3.68, Upper lip raiser 3.24, Lid tightener 2.71, Lip corner puller 2.68",
+    "cohorts": [
+     "emotional continuation",
+     "neutral gold"
+    ],
+    "systems": {
+     "procl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "sadness",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "sadness",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 523,
+    "utt": 6,
+    "speaker": "Chandler",
+    "text": "Oh.",
+    "gold": "neutral",
+    "audio": "moderate-pitched, highly expressive speech with low energy, stable voice, rough tone, and moderate background noise.",
+    "visual": "Lip corner depressor 5.00, Lips part 3.12, Upper lip raiser 2.96, Cheek raiser 2.19",
+    "cohorts": [
+     "emotional continuation",
+     "short generic turn",
+     "neutral gold"
+    ],
+    "systems": {
+     "procl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "emoberta": {
+      "label": "neutral",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     }
+    },
+    "n_baselines_lost": 0,
+    "procl_only": false,
+    "beats_all": false
+   },
+   {
+    "index": 524,
+    "utt": 7,
+    "speaker": "Chandler",
+    "text": "Oh right!",
+    "gold": "surprise",
+    "audio": "low-pitched, highly expressive speech with low energy, stable voice, clear tone, and minimal background noise.",
+    "visual": "Chin raiser 2.15, Upper lip raiser 1.80, Cheek raiser 1.77, Dimpler 1.58",
+    "cohorts": [
+     "emotional shift",
+     "short generic turn",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "surprise",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "surprise",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "spcl": {
+      "label": "joy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "joy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 2,
+    "procl_only": true,
+    "beats_all": false
+   },
+   {
+    "index": 525,
+    "utt": 8,
+    "speaker": "Chandler",
+    "text": "Right!",
+    "gold": "surprise",
+    "audio": "low-pitched, highly expressive speech with moderate energy, stable voice, clear tone, and moderate background noise.",
+    "visual": "Lips part 2.61, Cheek raiser 2.50, Dimpler 2.48, Lid tightener 2.11",
+    "cohorts": [
+     "emotional continuation",
+     "short generic turn",
+     "confusable intensity pair"
+    ],
+    "systems": {
+     "procl": {
+      "label": "surprise",
+      "n_correct": 1,
+      "n_seeds": 1,
+      "all_correct": true,
+      "none_correct": false
+     },
+     "gen": {
+      "label": "joy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "spcl": {
+      "label": "joy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     },
+     "emoberta": {
+      "label": "joy",
+      "n_correct": 0,
+      "n_seeds": 1,
+      "all_correct": false,
+      "none_correct": true
+     }
+    },
+    "n_baselines_lost": 3,
+    "procl_only": true,
+    "beats_all": true
+   }
+  ]
+ }
+}

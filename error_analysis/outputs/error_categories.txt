@@ -1,0 +1,37 @@
+
+======================================================================================
+IEMOCAP  ProCL adapted_proto, ctx_aud_vis, seeds 42
+errors/seed [481]  (submitted: 473)
+======================================================================================
+category                          recomputed %  paper %  delta
+--------------------------------------------------------------------------------------
+human disagreement              NOT COMPUTABLE       56
+withheld facial evidence           45.7 +/- 0.0       40     +6
+context copying                    35.1 +/- 0.0       38     -3
+misleading audio                   36.2 +/- 0.0       34     +2
+neutral flattening                 22.2 +/- 0.0       23     -1
+neutral overreading                24.1 +/- 0.0       22     +2
+happy/excited confusion            18.7 +/- 0.0       21     -2
+anger/frustration confusion        21.8 +/- 0.0       19     +3
+valence flip                        3.5 +/- 0.0        4     -0
+same-valence confusion             50.1 +/- 0.0        -    new
+both branches fail                 74.2 +/- 0.0        -    new
+  meld id check: 2610/2610 exact text matches
+
+======================================================================================
+MELD  ProCL adapted_proto, ctx_aud_vis, seeds 42
+errors/seed [953]  (submitted: 910)
+======================================================================================
+category                          recomputed %  paper %  delta
+--------------------------------------------------------------------------------------
+withheld facial evidence           40.7 +/- 0.0       44     -3
+misleading audio                   44.8 +/- 0.0       41     +4
+neutral overreading                38.7 +/- 0.0       37     +2
+surprise ambiguity                 26.5 +/- 0.0       30     -3
+context copying                    17.1 +/- 0.0       20     -3
+neutral flattening                 19.0 +/- 0.0       20     -1
+same-valence confusion             17.1 +/- 0.0       15     +2
+valence flip                        8.3 +/- 0.0        8     +0
+both branches fail              NOT COMPUTABLE       87
+
+wrote error_analysis/outputs/error_categories.json

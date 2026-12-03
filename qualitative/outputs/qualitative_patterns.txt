@@ -1,0 +1,93 @@
+    [gen gen__iemocap__aud_vis__seed42] primary: matched 1618/1623 unmatched_rows=5
+
+====================================================================================================
+IEMOCAP  cohort accuracy, mean over seeds (ProCL n=1, generative n=1)
+====================================================================================================
+cohort                                   n         ctx     ctx_aud     ctx_vis ctx_aud_vis     prompt)
+------------------------------------------------------------------------------------------------------
+affect-incongruent (sarcasm-like)       86        66.3        69.8        66.3        67.4        60.0
+emotional shift                        683        59.3        59.9        60.3        59.9        62.6
+emotional continuation                 909        74.6        77.7        77.3        78.3        74.6
+short generic turn                     333        68.5        72.4        71.8        72.1        74.3
+long turn                              203        69.5        73.4        72.4        73.4        72.4
+confusable intensity pair             1239        67.1        70.5        70.8        70.5        65.9
+rare class                             144        50.0        53.5        63.2        52.8        58.7
+neutral gold                           384        70.8        68.2        66.9        69.8        81.2
+
+  unanimous disagreements: ProCL right/gen wrong = 154, gen right/ProCL wrong = 141
+
+  --- ProCL right, generative wrong (first 6) ---
+   [ELIZABETH] "oh-"
+      gold=happy  procl=happy  gen=excited  cohorts=['emotional shift', 'short generic turn', 'confusable intensity pair', 'rare class']
+   [ELIZABETH] "oh."
+      gold=happy  procl=happy  gen=excited  cohorts=['emotional continuation', 'short generic turn', 'confusable intensity pair', 'rare class']
+   [ELIZABETH] "Oh, Then you had a whole weekend of camping?"
+      gold=happy  procl=happy  gen=excited  cohorts=['emotional continuation', 'confusable intensity pair', 'rare class']
+   [ELIZABETH] "Oh, right. sure [LAUGHTER]"
+      gold=happy  procl=happy  gen=excited  cohorts=['emotional continuation', 'confusable intensity pair', 'rare class']
+   [ELIZABETH] "So where are you going to have your wedding?"
+      gold=happy  procl=happy  gen=excited  cohorts=['emotional continuation', 'confusable intensity pair', 'rare class']
+   [WILLIAM] "Of course.  We'll go out to dinner later this week."
+      gold=excited  procl=excited  gen=neutral  cohorts=['emotional shift', 'confusable intensity pair']
+
+  --- generative right, ProCL wrong (first 6) ---
+   [WILLIAM] "Guess what?"
+      gold=excited  procl=happy  gen=excited  cohorts=['short generic turn', 'confusable intensity pair']
+   [WILLIAM] "She--,well, she said yes, first of all, let me say that right off the bat. Well, I would like to"
+      gold=happy  procl=excited  gen=happy  cohorts=['affect-incongruent (sarcasm-like)', 'emotional shift', 'long turn', 'confusable intensity pair', 'rare class']
+   [ELIZABETH] "uh-huh"
+      gold=neutral  procl=happy  gen=neutral  cohorts=['emotional shift', 'short generic turn', 'neutral gold']
+   [WILLIAM] "Wasn't that great? I didn't want it to be too hokey.but- but- She liked it.She liked it."
+      gold=happy  procl=excited  gen=happy  cohorts=['emotional shift', 'confusable intensity pair', 'rare class']
+   [WILLIAM] "Yeah.  And she said yes.  And she cried, of course."
+      gold=happy  procl=excited  gen=happy  cohorts=['emotional continuation', 'confusable intensity pair', 'rare class']
+   [WILLIAM] "We're going to do it back in the Midwest where her family all is.  They're all out there. you kn"
+      gold=happy  procl=neutral  gen=happy  cohorts=['emotional continuation', 'long turn', 'confusable intensity pair', 'rare class']
+  meld id check: 2610/2610 exact text matches
+    [gen gen__meld__aud_vis__seed42] primary: matched 2601/2610 unmatched_rows=9
+
+====================================================================================================
+MELD  cohort accuracy, mean over seeds (ProCL n=1, generative n=1)
+====================================================================================================
+cohort                                   n         ctx     ctx_aud     ctx_vis ctx_aud_vis     prompt)
+------------------------------------------------------------------------------------------------------
+affect-incongruent (sarcasm-like)       54        48.1        44.4        50.0        48.1        40.7
+emotional shift                       1353        58.8        57.1        58.1        58.2        63.6
+emotional continuation                 977        68.6        68.3        67.7        69.3        78.2
+short generic turn                     715        71.7        70.8        71.5        72.7        75.4
+long turn                               38        39.5        39.5        34.2        44.7        63.2
+confusable intensity pair             1354        58.6        59.7        58.3        56.9        55.2
+rare class                             118        36.4        48.3        39.8        31.4        27.6
+neutral gold                          1256        68.8        65.2        67.5        70.6        86.2
+
+  unanimous disagreements: ProCL right/gen wrong = 184, gen right/ProCL wrong = 356
+
+  --- ProCL right, generative wrong (first 6) ---
+   [Mark] "Why do all youre coffee mugs have numbers on the bottom?"
+      gold=surprise  procl=surprise  gen=neutral  cohorts=['confusable intensity pair']
+   [Joey] "Push!"
+      gold=joy  procl=joy  gen=neutral  cohorts=['emotional shift', 'short generic turn', 'confusable intensity pair']
+   [Joey] "Push 'em out, push 'em out, harder, harder."
+      gold=joy  procl=joy  gen=neutral  cohorts=['emotional continuation', 'confusable intensity pair']
+   [Joey] "Push 'em out, push 'em out, way out!"
+      gold=joy  procl=joy  gen=neutral  cohorts=['emotional continuation', 'confusable intensity pair']
+   [Joey] "Let's  I was justyeah, right."
+      gold=joy  procl=joy  gen=neutral  cohorts=['emotional continuation', 'confusable intensity pair']
+   [Joey] "Push!"
+      gold=joy  procl=joy  gen=neutral  cohorts=['emotional continuation', 'short generic turn', 'confusable intensity pair']
+
+  --- generative right, ProCL wrong (first 6) ---
+   [Joey] "Come on, Lydia, you can do it."
+      gold=neutral  procl=joy  gen=neutral  cohorts=['neutral gold']
+   [Ross] "Yes but too me he's just, man."
+      gold=neutral  procl=anger  gen=neutral  cohorts=['emotional continuation', 'neutral gold']
+   [Monica] "What?"
+      gold=neutral  procl=surprise  gen=neutral  cohorts=['emotional shift', 'short generic turn', 'neutral gold']
+   [Joey] "Theyre just ten blocks away, if I run, I can make it."
+      gold=neutral  procl=fear  gen=neutral  cohorts=['emotional shift', 'neutral gold']
+   [Chandler] "Youre coming on to the entire room!  Im Chandler."
+      gold=anger  procl=surprise  gen=anger  cohorts=['confusable intensity pair']
+   [Joey] "And its not fake, its totally brutal."
+      gold=neutral  procl=disgust  gen=neutral  cohorts=['emotional continuation', 'neutral gold']
+
+wrote qualitative/outputs/qualitative_patterns.json

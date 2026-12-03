@@ -1,0 +1,48 @@
+  meld id check: 2610/2610 exact text matches
+
+=== iemocap (n=1623) ===
+  voice      wins  116  losses   83  net  +33   losses up/down/same 46/36/1
+             escalation among ALL its errors 61% vs transcript-only control 55%
+  face       wins  114  losses   83  net  +31   losses up/down/same 44/36/3
+             top AU is articulation: losses 58%, wins 54%, corpus 59%  <- no enrichment
+             escalation among ALL its errors 55% vs transcript-only control 55%
+  voice+face wins  120  losses   81  net  +39   losses up/down/same 42/39/0
+             top AU is articulation: losses 49%, wins 55%, corpus 59%  <- no enrichment
+             escalation among ALL its errors 58% vs transcript-only control 55%
+  channels split on 238 utterances; voice+face resolves 126 of them correctly
+  pair adjudication (share of flips the channel gets right):
+     voice       199 decided flips, top-6 pairs = 87% | excited / happy 61%, angry / frustrated 60%, excited / neutral 68%
+     face        197 decided flips, top-6 pairs = 89% | excited / happy 73%, frustrated / neutral 48%, angry / frustrated 69%
+     voice+face  201 decided flips, top-6 pairs = 88% | excited / happy 62%, angry / frustrated 64%, excited / neutral 67%
+  per-gold-class net effect (win - loss):
+     frustrated   n= 381  voice  +29  face  +53  voice+face  +20
+     excited      n= 299  voice  +16  face   -2  voice+face  +13
+     angry        n= 170  voice   +3  face   -6  voice+face   +6
+     happy        n= 144  voice   +5  face  +19  voice+face   +4
+     sad          n= 245  voice  -10  face  -18  voice+face   +0
+     neutral      n= 384  voice  -10  face  -15  voice+face   -4
+
+=== meld (n=2610) ===
+  voice      wins  159  losses  189  net  -30   losses up/down/same 116/66/7
+             escalation among ALL its errors 64% vs transcript-only control 63%
+  face       wins  165  losses  185  net  -20   losses up/down/same 121/54/10
+             top AU is articulation: losses 42%, wins 44%, corpus 42%  <- no enrichment
+             escalation among ALL its errors 66% vs transcript-only control 63%
+  voice+face wins  210  losses  210  net   +0   losses up/down/same 101/100/9
+             top AU is articulation: losses 40%, wins 44%, corpus 42%  <- no enrichment
+             escalation among ALL its errors 57% vs transcript-only control 63%
+  channels split on 310 utterances; voice+face resolves 175 of them correctly
+  pair adjudication (share of flips the channel gets right):
+     voice       348 decided flips, top-6 pairs = 65% | joy / neutral 35%, neutral / surprise 42%, neutral / sadness 52%
+     face        350 decided flips, top-6 pairs = 62% | joy / neutral 53%, neutral / surprise 33%, neutral / sadness 57%
+     voice+face  420 decided flips, top-6 pairs = 68% | joy / neutral 47%, neutral / sadness 48%, neutral / surprise 46%
+  per-gold-class net effect (win - loss):
+     neutral      n=1256  voice  -45  face  -16  voice+face  +23
+     joy          n= 402  voice  +23  face  -17  voice+face  +10
+     sadness      n= 208  voice   +6  face   +2  voice+face   +6
+     disgust      n=  68  voice  +12  face   +4  voice+face   +0
+     fear         n=  50  voice   +2  face   +0  voice+face   -6
+     surprise     n= 281  voice   -8  face  +11  voice+face  -10
+     anger        n= 345  voice  -20  face   -4  voice+face  -23
+
+483 examples across 127 dialogues -> error_analysis/outputs/modality_error_analysis.json

@@ -1,0 +1,10 @@
+# Verifying the paper's numbers needs only these four packages (no GPU, no torch).
+# Versions are the ones the shipped outputs were produced with.
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+reportlab==5.1.0
+
+# reportlab is needed only to rebuild the PDF reports in */outputs/;
+# every .txt and .json artifact builds without it.
+# Training additionally needs requirements.txt (torch, peft, trl, ...).

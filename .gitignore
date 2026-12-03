@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Local environments
+env/
+venv/
+*-env/
+
+# Model weights, adapters and training checkpoints are not distributed
+models/
+checkpoints/
+checkpoints_gen/*/
+!checkpoints_gen
+finetuned_llm*/
+mlp/
+wavlm/
+videomae/
+analysis/
+*.pt
+*.safetensors
+baselines/*/scratch/
+baselines/*/models/
+
+# Local run state and logs
+logs/
+run_locks/
+run_state*.json
+baselines/*/logs/
+
+# ---------------------------------------------------------------- data/
+# About 1.2 GB of built prompts. The analyses read only the test split, so the
+# repository tracks the two MELD test files they open, every verbalised cue and
+# interpretation file (no transcripts), and data/README.md. See data/README.md.
+data/*
+!data/README.md
+!data/meld.test.0shot_w5_ImplicitEmotion_V3_qwen_3_14b_Aud_Vis.jsonl
+!data/meld.test.json
+# verbalised prosody / Action Unit / interpretation cues - no transcripts
+!data/*_audio_descriptions.json
+!data/*_visual_descriptions.json
+!data/*dialogue_visual_expressions.json
+
+# Exceeds GitHub's 100 MB per-file limit; rebuild with
+# scripts/build_retrieval_library.py
+data/Emotion_Retrieval_Library.json
+
+# The 4096-d embedding cache behind the geometry figure
+results/summary/embeddings/
+
+# Partial recomputations, which must never stand in for the committed artifacts
+results/summary/c2_paired_*.json
+results/summary/c2_paired_*.txt
+qualitative/outputs/*_seed[0-9][0-9].json.tmp
+
+# Generated report PDFs are not distributed: they only re-render the .json/.txt
+# in the same directory, which are tracked. Rebuild any of them with
+#   python paper_tables/make_paper_tables_pdf.py
+#   python error_analysis/make_error_analysis_pdf.py
+#   python qualitative/make_seed42_report.py
+#   python qualitative/make_qualitative_wins.py
+error_analysis/outputs/*.pdf
+paper_tables/outputs/*.pdf
+qualitative/outputs/*.pdf
+qualitative/outputs/wins/*.pdf
+qualitative/outputs/wins_*/*.pdf
+
+# The paper's figures are not distributed. Redraw them with figures/make_figure3.py
+# (reads results/summary/geometry.json, no GPU needed).
+figures/

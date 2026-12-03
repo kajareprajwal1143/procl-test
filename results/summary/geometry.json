@@ -1,0 +1,137 @@
+{
+ "_meta": {
+  "input": "ctx_aud_vis",
+  "configs": {
+   "frozen": "frozen_head",
+   "adapted": "adapted_proto"
+  },
+  "metric": "silhouette, cosine distance, full 4096-d space, gold labels",
+  "written": "2026-11-18 05:55:00",
+  "seeds": [
+   42
+  ],
+  "note": "Recomputed over the seed-42 runs. The silhouettes printed in the paper's figure came from separate single-seed runs, as scripts/figure3_geometry.py explains, so they differ slightly."
+ },
+ "entries": {
+  "iemocap|frozen|base": {
+   "tag": "procl__iemocap__frozen_head__ctx_aud_vis__seed42",
+   "dataset": "iemocap",
+   "config": "frozen",
+   "learning": "frozen_head",
+   "seed": null,
+   "splits": {
+    "test": {
+     "silhouette": 0.025421,
+     "n": 1623,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "iemocap__frozen__base__test"
+    },
+    "train": {
+     "silhouette": 0.015722,
+     "n": 5163,
+     "dim": 4096,
+     "seconds": 0.1,
+     "cache": "iemocap__frozen__base__train"
+    },
+    "valid": {
+     "silhouette": 0.053028,
+     "n": 647,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "iemocap__frozen__base__valid"
+    }
+   }
+  },
+  "iemocap|adapted|42": {
+   "tag": "procl__iemocap__adapted_proto__ctx_aud_vis__seed42",
+   "dataset": "iemocap",
+   "config": "adapted",
+   "learning": "adapted_proto",
+   "seed": 42,
+   "splits": {
+    "test": {
+     "silhouette": 0.056694,
+     "n": 1623,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "iemocap__adapted__42__test"
+    },
+    "train": {
+     "silhouette": 0.052308,
+     "n": 5163,
+     "dim": 4096,
+     "seconds": 0.1,
+     "cache": "iemocap__adapted__42__train"
+    },
+    "valid": {
+     "silhouette": 0.072462,
+     "n": 647,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "iemocap__adapted__42__valid"
+    }
+   }
+  },
+  "meld|frozen|base": {
+   "tag": "procl__meld__frozen_head__ctx_aud_vis__seed42",
+   "dataset": "meld",
+   "config": "frozen",
+   "learning": "frozen_head",
+   "seed": null,
+   "splits": {
+    "train": {
+     "silhouette": -0.011705,
+     "n": 9989,
+     "dim": 4096,
+     "seconds": 0.1,
+     "cache": "meld__frozen__base__train"
+    },
+    "valid": {
+     "silhouette": -0.004867,
+     "n": 1109,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "meld__frozen__base__valid"
+    },
+    "test": {
+     "silhouette": -0.013429,
+     "n": 2610,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "meld__frozen__base__test"
+    }
+   }
+  },
+  "meld|adapted|42": {
+   "tag": "procl__meld__adapted_proto__ctx_aud_vis__seed42",
+   "dataset": "meld",
+   "config": "adapted",
+   "learning": "adapted_proto",
+   "seed": 42,
+   "splits": {
+    "train": {
+     "silhouette": 0.064816,
+     "n": 9989,
+     "dim": 4096,
+     "seconds": 0.2,
+     "cache": "meld__adapted__42__train"
+    },
+    "valid": {
+     "silhouette": 0.038022,
+     "n": 1109,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "meld__adapted__42__valid"
+    },
+    "test": {
+     "silhouette": 0.034717,
+     "n": 2610,
+     "dim": 4096,
+     "seconds": 0.0,
+     "cache": "meld__adapted__42__test"
+    }
+   }
+  }
+ }
+}

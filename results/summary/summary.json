@@ -1,0 +1,2529 @@
+{
+  "iemocap|adapted|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 67.52926678989526,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 67.86865647313462,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 67.17920094731845,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 54.81481481481482,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 77.08333333333334,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 79.0352504638219,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 86.93877551020408,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 66.27737226277372,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 59.114583333333336,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 66.15776081424937,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 76.47058823529412,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 72.2007722007722,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 62.54180602006689,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 64.58923512747874,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 59.84251968503938,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|adapted_proto|ctx": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 67.96056685150955,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 67.53354507736123,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 66.69938533118912,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 52.17391304347826,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 50.0,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 82.12927756653993,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 88.16326530612245,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 70.10309278350515,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.83333333333334,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 64.92890995260665,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 80.58823529411765,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 71.26050420168067,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.90301003344482,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 59.60061443932412,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 50.91863517060368,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|adapted_proto|ctx_aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 69.99383857054838,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 69.94171123068956,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 68.81443786749483,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 52.55972696245734,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 53.47222222222222,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 82.39999999999999,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 84.08163265306122,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 70.43010752688173,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 68.22916666666666,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 66.82577565632458,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 82.35294117647058,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 76.12687813021702,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 76.2541806020067,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 64.54413892908828,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 58.53018372703412,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|adapted_proto|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.36352433764634,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 70.13579447333781,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 69.1022728601737,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 52.23367697594502,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.77777777777778,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 82.44274809160305,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 88.16326530612245,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 70.61923583662714,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 69.79166666666666,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 68.5851318944844,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 84.11764705882354,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 76.66098807495742,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 75.25083612040135,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 64.07185628742515,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 56.16797900262467,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|adapted_proto|ctx_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 69.87060998151571,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 70.01626975176933,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 69.73843549898822,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 60.66666666666667,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 63.19444444444444,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 82.6722338204593,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 80.81632653061224,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 68.44207723035952,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 66.92708333333334,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 67.70025839793283,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 77.05882352941177,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 74.20494699646643,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.23411371237458,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 64.74442988204456,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 64.82939632545933,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|adapted_proto|target": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 54.40542205791744,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 54.325191002989015,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 53.24442583966441,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 37.41496598639456,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 38.19444444444444,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 62.890625,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 65.71428571428571,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 54.310344827586206,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 49.21875,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 54.166666666666664,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 68.82352941176471,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 59.27152317880795,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 59.86622073578596,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 51.41242937853108,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 47.76902887139108,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_head|ctx": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 67.4060382008626,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 66.49687910464453,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 63.46193699327195,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 34.70319634703196,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 26.38888888888889,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 82.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 83.6734693877551,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 66.48793565683646,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 64.58333333333334,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 56.86900958466453,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.352941176470594,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 72.8414442700157,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 77.59197324414716,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 67.87003610108303,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 74.01574803149606,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_head|ctx_aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 67.34442390634628,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 67.0168804887244,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 65.10622555943543,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 39.02439024390244,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 33.33333333333333,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 79.29515418502203,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 73.46938775510205,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 68.27586206896552,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 77.34375,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 66.84210526315789,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 74.70588235294117,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 74.78849407783417,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 73.91304347826086,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 62.4113475177305,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 57.74278215223097,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_head|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 67.96056685150955,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 67.62708190343696,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 65.86610935864073,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 42.44897959183673,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 36.11111111111111,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 80.17429193899783,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 75.10204081632654,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 69.33962264150944,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 76.5625,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 66.14173228346458,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 74.11764705882354,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 74.3801652892562,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 75.25083612040135,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 62.71186440677966,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 58.26771653543307,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_head|ctx_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 65.31115218730746,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.53758927557523,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 62.749216889563705,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 37.83783783783784,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 29.166666666666668,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 80.92243186582809,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 78.77551020408163,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 65.22292993630573,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 66.66666666666666,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 61.42857142857143,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 75.88235294117646,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 72.70029673590504,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 81.93979933110369,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 58.38323353293413,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 51.181102362204726,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_head|target": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 53.11152187307455,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 52.365342026103555,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 50.41829789303215,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 27.64976958525346,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 20.833333333333336,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 57.475083056478404,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.61224489795919,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 53.383458646616546,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 55.46875,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 55.84045584045584,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 57.647058823529406,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 52.14007782101168,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 44.81605351170568,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 56.02094240837696,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 56.16797900262467,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|frozen_proto|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 66.35859519408503,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 66.23641646806084,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 64.50670291266468,
+      "std": 0.0
+    },
+    "per_class": {
+      "happy": {
+        "f1": {
+          "mean": 41.89723320158103,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 36.80555555555556,
+          "std": 0.0
+        },
+        "support": 144
+      },
+      "sad": {
+        "f1": {
+          "mean": 79.0909090909091,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 71.0204081632653,
+          "std": 0.0
+        },
+        "support": 245
+      },
+      "neutral": {
+        "f1": {
+          "mean": 67.39659367396594,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 72.13541666666666,
+          "std": 0.0
+        },
+        "support": 384
+      },
+      "angry": {
+        "f1": {
+          "mean": 63.961813842482094,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 78.82352941176471,
+          "std": 0.0
+        },
+        "support": 170
+      },
+      "excited": {
+        "f1": {
+          "mean": 72.93729372937293,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 73.91304347826086,
+          "std": 0.0
+        },
+        "support": 299
+      },
+      "frustrated": {
+        "f1": {
+          "mean": 61.756373937677054,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 57.21784776902887,
+          "std": 0.0
+        },
+        "support": 381
+      }
+    }
+  },
+  "iemocap|test|audio alone vs audio+visual": {
+    "delta_weighted_f1": -0.1940832426482464,
+    "p_values": [
+      0.6426674253796115
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "iemocap|test|audio adds over context": {
+    "delta_weighted_f1": 2.4081661533283394,
+    "p_values": [
+      0.023062898871225278
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "iemocap|test|context adds over target": {
+    "delta_weighted_f1": 13.208354074372208,
+    "p_values": [
+      3.0153763038047793e-24
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "iemocap|test|visual adds over context": {
+    "delta_weighted_f1": 2.482724674408099,
+    "p_values": [
+      0.03230137918287834
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "iemocap|test|adaptation+prototypes vs head only": {
+    "delta_weighted_f1": 2.5087125699008506,
+    "p_values": [
+      0.02080923530954221
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "iemocap|test|adaptation alone vs head only": {
+    "delta_weighted_f1": 0.24157456969766677,
+    "p_values": [
+      0.7377685949775268
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "iemocap|test|prototypes alone vs head only": {
+    "delta_weighted_f1": -1.390665435376115,
+    "p_values": [
+      0.02673517285597541
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "meld|adapted|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 58.88888888888889,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 61.18898748608459,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 48.92234306839298,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 70.10014306151645,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 58.51910828025477,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.941344778254646,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 73.30960854092527,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 22.330097087378643,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 46.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.88461538461539,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 61.61369193154034,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 62.68656716417911,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 34.04255319148936,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 58.82352941176471,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 51.42857142857142,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 49.56521739130435,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|adapted_proto|ctx": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 63.48659003831417,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.86164441969416,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 50.624838991122225,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 75.68988173455979,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 68.78980891719745,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 59.90639625585024,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 68.32740213523132,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 22.377622377622377,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 32.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.48979591836735,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.40384615384615,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 64.42786069651741,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 64.42786069651741,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 32.72727272727273,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 39.705882352941174,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 54.7550432276657,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 55.072463768115945,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|adapted_proto|ctx_aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 62.337164750957854,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 63.98635696634894,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 50.93333903154026,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 74.42071785552021,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 65.20700636942675,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.69218500797449,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 65.48042704626334,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 23.52941176470588,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 36.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 46.464646464646464,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 55.28846153846154,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 63.22869955156951,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.1492537313433,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 37.32057416267943,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 57.35294117647059,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 52.87713841368584,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 49.275362318840585,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|adapted_proto|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 63.48659003831417,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.58207627030662,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 49.35534561057835,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 76.33390705679862,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 70.62101910828027,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.995137763371154,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 64.76868327402136,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 16.94915254237288,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 20.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.921875,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 55.28846153846154,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 64.20047732696898,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 66.91542288557214,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 32.142857142857146,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 39.705882352941174,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 51.94401244167963,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 48.40579710144928,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|adapted_proto|ctx_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 62.720306513409966,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.37724640799854,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 50.33240825492052,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 75.57932263814617,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 67.51592356687898,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.24964131994261,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 72.24199288256227,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 21.052631578947366,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 32.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 45.030425963488845,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 53.36538461538461,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 63.10299869621904,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 60.19900497512438,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 35.63218390804598,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 45.588235294117645,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 53.67965367965368,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 53.91304347826087,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|adapted_proto|target": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 60.53639846743295,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 62.19783874510546,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 48.811393361091845,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 73.34525939177102,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 65.28662420382165,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.265139116202946,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 63.345195729537366,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 30.76923076923077,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 44.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 37.72819472616633,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 44.71153846153847,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 61.89917936694022,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 65.67164179104478,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 28.57142857142857,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 42.64705882352941,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 51.10132158590308,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 50.43478260869565,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_head|ctx": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 66.3984674329502,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.71072007424043,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 48.899482388654405,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 77.18145308506755,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 84.156050955414,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 58.52782764811491,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 58.00711743772242,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 18.75,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 12.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 43.125,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 33.17307692307692,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 61.34663341645885,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 61.19402985074627,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 28.235294117647058,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 17.647058823529413,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 55.13016845329249,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.17391304347826,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_head|ctx_aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 64.25287356321839,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 62.37557000395607,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 46.8012009015993,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 75.2764894755619,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 83.9968152866242,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 57.971014492753625,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 56.93950177935944,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 16.129032258064516,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 10.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 43.63636363636363,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 34.61538461538461,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 54.64052287581699,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 51.99004975124378,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 26.96629213483146,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 17.647058823529413,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 52.988691437802906,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 47.53623188405797,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_head|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 63.86973180076628,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 62.151930837894476,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 46.99749724749008,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 75.90361445783132,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 85.27070063694268,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 53.58649789029536,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 45.195729537366546,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 15.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 12.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.266666666666666,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 39.90384615384615,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 52.976190476190474,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 44.27860696517413,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 34.40860215053764,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 23.52941176470588,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 52.84090909090909,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 53.91304347826087,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_head|ctx_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 65.13409961685824,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 63.39805007561093,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 47.64905416361359,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 77.2888573456352,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 86.70382165605095,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 55.88235294117647,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 47.330960854092524,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 13.88888888888889,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 10.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.266666666666666,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 39.90384615384615,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 55.13196480938416,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 46.766169154228855,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 34.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 25.0,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 53.08464849354376,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 53.62318840579711,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_head|target": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 66.4367816091954,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 64.29397033299892,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 48.273060803161314,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 78.91156462585033,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 87.73885350318471,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 57.30994152046783,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 52.313167259786475,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 21.21212121212121,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 14.000000000000002,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 37.34177215189873,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 28.365384615384613,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 63.40269277845777,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 64.42786069651741,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 33.33333333333333,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 22.058823529411764,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 46.400000000000006,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 42.028985507246375,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|frozen_proto|ctx_aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 62.1455938697318,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 60.65733951850552,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 40.1151559940436,
+      "std": 0.0
+    },
+    "per_class": {
+      "neutral": {
+        "f1": {
+          "mean": 74.65007776049767,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 76.43312101910828,
+          "std": 0.0
+        },
+        "support": 1256
+      },
+      "surprise": {
+        "f1": {
+          "mean": 55.60538116591929,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 66.19217081850533,
+          "std": 0.0
+        },
+        "support": 281
+      },
+      "fear": {
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "support": 50
+      },
+      "sadness": {
+        "f1": {
+          "mean": 44.79638009049774,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 47.59615384615385,
+          "std": 0.0
+        },
+        "support": 208
+      },
+      "joy": {
+        "f1": {
+          "mean": 54.862842892768086,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 54.72636815920397,
+          "std": 0.0
+        },
+        "support": 402
+      },
+      "disgust": {
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "support": 68
+      },
+      "anger": {
+        "f1": {
+          "mean": 50.89141004862236,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 45.507246376811594,
+          "std": 0.0
+        },
+        "support": 345
+      }
+    }
+  },
+  "meld|test|audio alone vs audio+visual": {
+    "delta_weighted_f1": -0.5957193039576758,
+    "p_values": [
+      0.12944297033282623
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "meld|test|audio adds over context": {
+    "delta_weighted_f1": -0.8752874533452082,
+    "p_values": [
+      0.11992448075351246
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "meld|test|context adds over target": {
+    "delta_weighted_f1": 2.663805674588693,
+    "p_values": [
+      0.0021904305216823685
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "meld|test|visual adds over context": {
+    "delta_weighted_f1": -0.48439801169560814,
+    "p_values": [
+      0.3098201765186668
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "meld|test|adaptation+prototypes vs head only": {
+    "delta_weighted_f1": 2.430145432412145,
+    "p_values": [
+      0.717359084639976
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "n.s."
+  },
+  "meld|test|adaptation alone vs head only": {
+    "delta_weighted_f1": -0.9629433518098862,
+    "p_values": [
+      1.20880872078832e-06
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "meld|test|prototypes alone vs head only": {
+    "delta_weighted_f1": -1.4945913193889493,
+    "p_values": [
+      0.01705720483107419
+    ],
+    "seeds": [
+      42
+    ],
+    "verdict": "sig"
+  },
+  "iemocap|generative|text": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.24029574861368,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 70.2715218858538,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 69.6295135884368,
+      "std": 0.0
+    }
+  },
+  "iemocap|generative|aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 71.34935304990758,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 71.4970856183473,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 70.89088289563206,
+      "std": 0.0
+    }
+  },
+  "iemocap|generative|vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.67159581022797,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 70.78866242168604,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 70.07229264445503,
+      "std": 0.0
+    }
+  },
+  "iemocap|generative|aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 69.6241528034504,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 69.56877024768872,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 69.12684926258554,
+      "std": 0.0
+    }
+  },
+  "meld|generative|text": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.49808429118774,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 69.61145345704224,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 55.12380974160212,
+      "std": 0.0
+    }
+  },
+  "meld|generative|aud": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.0,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 68.78067532630403,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 54.71779213906201,
+      "std": 0.0
+    }
+  },
+  "meld|generative|vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 70.38314176245211,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 69.35898291852219,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 55.416298510847575,
+      "std": 0.0
+    }
+  },
+  "meld|generative|aud_vis": {
+    "n_seeds": 1,
+    "seeds": [
+      42
+    ],
+    "accuracy": {
+      "mean": 69.96168582375479,
+      "std": 0.0
+    },
+    "weighted_f1": {
+      "mean": 68.98898993217156,
+      "std": 0.0
+    },
+    "macro_f1": {
+      "mean": 54.113931792911984,
+      "std": 0.0
+    }
+  },
+  "c2|iemocap|reduced (ctx+audio+visual)": {
+    "procl": "70.45",
+    "generative": "67.31",
+    "n_procl": 1,
+    "n_gen": 1
+  },
+  "c2|iemocap|full PRC-Emo prompt": {
+    "procl": "69.78",
+    "generative": "69.57",
+    "n_procl": 1,
+    "n_gen": 1
+  },
+  "c2|meld|reduced (ctx+audio+visual)": {
+    "procl": "64.95",
+    "generative": "68.29",
+    "n_procl": 1,
+    "n_gen": 1
+  },
+  "c2|meld|full PRC-Emo prompt": {
+    "procl": "65.15",
+    "generative": "68.99",
+    "n_procl": 1,
+    "n_gen": 1
+  },
+  "r3|ablate__iemocap__mlp_only": {
+    "n_seeds": 1,
+    "weighted_f1_mean": 67.19375709348695
+  },
+  "r3|ablate__iemocap__no_membank": {
+    "n_seeds": 1,
+    "weighted_f1_mean": 66.54884280367762
+  },
+  "r3|ablate__iemocap__no_proto_loss": {
+    "n_seeds": 1,
+    "weighted_f1_mean": 70.34672997969975
+  },
+  "r3|ablate__iemocap__no_supcon": {
+    "n_seeds": 1,
+    "weighted_f1_mean": 72.19840424253599
+  },
+  "r3|ablate__iemocap__proto_only": {
+    "n_seeds": 1,
+    "weighted_f1_mean": 67.25702502991552
+  },
+  "c3|procl__iemocap__nomouthau": {
+    "n_seeds": 1
+  }
+}

@@ -1,0 +1,137 @@
+
+========================================================================================================
+IEMOCAP  (mean±std over seeds)
+========================================================================================================
+Row                                   n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+ProCL + adaptation                    1          67.53          67.87          67.18
+Input: context                        1          67.96          67.53          66.70
+Input: context + audio                1          69.99          69.94          68.81
+ProCL + adaptation + prototypes       1          70.36          70.14          69.10
+Input: context + visual               1          69.87          70.02          69.74
+Input: target only                    1          54.41          54.33          53.24
+ProCL: context, frozen                1          67.41          66.50          63.46
+ProCL: context + A, frozen            1          67.34          67.02          65.11
+ProCL: context + A/V, frozen          1          67.96          67.63          65.87
+ProCL: context + V, frozen            1          65.31          64.54          62.75
+ProCL: target, frozen                 1          53.11          52.37          50.42
+ProCL + prototypes                    1          66.36          66.24          64.51
+
+  Per-class, headline config (adapted + prototypes, context + audio), n=1:
+  class         support             F1         recall
+  happy             144          52.56          53.47
+  sad               245          82.40          84.08
+  neutral           384          70.43          68.23
+  angry             170          66.83          82.35
+  excited           299          76.13          76.25
+  frustrated        381          64.54          58.53
+
+  Significance (exact McNemar on paired test predictions, per seed):
+    audio alone vs audio+visual                dW-F1= -0.19  p=['0.6427']  [n.s.]
+    audio adds over context                    dW-F1= +2.41  p=['0.0231']  [sig]
+    context adds over target                   dW-F1=+13.21  p=['0.0000']  [sig]
+    visual adds over context                   dW-F1= +2.48  p=['0.0323']  [sig]
+    adaptation+prototypes vs head only         dW-F1= +2.51  p=['0.0208']  [sig]
+    adaptation alone vs head only              dW-F1= +0.24  p=['0.7378']  [n.s.]
+    prototypes alone vs head only              dW-F1= -1.39  p=['0.0267']  [sig]
+
+========================================================================================================
+MELD  (mean±std over seeds)
+========================================================================================================
+Row                                   n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+ProCL + adaptation                    1          58.89          61.19          48.92
+Input: context                        1          63.49          64.86          50.62
+Input: context + audio                1          62.34          63.99          50.93
+ProCL + adaptation + prototypes       1          63.49          64.58          49.36
+Input: context + visual               1          62.72          64.38          50.33
+Input: target only                    1          60.54          62.20          48.81
+ProCL: context, frozen                1          66.40          64.71          48.90
+ProCL: context + A, frozen            1          64.25          62.38          46.80
+ProCL: context + A/V, frozen          1          63.87          62.15          47.00
+ProCL: context + V, frozen            1          65.13          63.40          47.65
+ProCL: target, frozen                 1          66.44          64.29          48.27
+ProCL + prototypes                    1          62.15          60.66          40.12
+
+  Per-class, headline config (adapted + prototypes, context + audio), n=1:
+  class         support             F1         recall
+  neutral          1256          74.42          65.21
+  surprise          281          58.69          65.48
+  fear               50          23.53          36.00
+  sadness           208          46.46          55.29
+  joy               402          63.23          70.15
+  disgust            68          37.32          57.35
+  anger             345          52.88          49.28
+
+  Significance (exact McNemar on paired test predictions, per seed):
+    audio alone vs audio+visual                dW-F1= -0.60  p=['0.1294']  [n.s.]
+    audio adds over context                    dW-F1= -0.88  p=['0.1199']  [n.s.]
+    context adds over target                   dW-F1= +2.66  p=['0.0022']  [sig]
+    visual adds over context                   dW-F1= -0.48  p=['0.3098']  [n.s.]
+    adaptation+prototypes vs head only         dW-F1= +2.43  p=['0.7174']  [n.s.]
+    adaptation alone vs head only              dW-F1= -0.96  p=['0.0000']  [sig]
+    prototypes alone vs head only              dW-F1= -1.49  p=['0.0171']  [sig]
+
+========================================================================================================
+GENERATIVE (Table 2) — IEMOCAP  (mean±std over seeds)
+========================================================================================================
+Row                                   n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+Ours, reproduced text model           1          70.24          70.27          69.63
+Ours, audio descriptors               1          71.35          71.50          70.89
+Ours, visual descriptors              1          70.67          70.79          70.07
+Ours, A/V descriptors                 1          69.62          69.57          69.13
+
+  Significance vs reproduced text model (exact McNemar, per seed):
+
+========================================================================================================
+GENERATIVE (Table 2) — MELD  (mean±std over seeds)
+========================================================================================================
+Row                                   n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+Ours, reproduced text model           1          70.50          69.61          55.12
+Ours, audio descriptors               1          70.00          68.78          54.72
+Ours, visual descriptors              1          70.38          69.36          55.42
+Ours, A/V descriptors                 1          69.96          68.99          54.11
+
+  Significance vs reproduced text model (exact McNemar, per seed):
+
+========================================================================================================
+C2  input-swap 2x2  (W-F1, mean±std over seeds)
+========================================================================================================
+
+  IEMOCAP
+  input                                               ProCL             generative
+  reduced (ctx+audio+visual)                          70.45                  67.31
+  full PRC-Emo prompt                                 69.78                  69.57
+
+  MELD
+  input                                               ProCL             generative
+  reduced (ctx+audio+visual)                          64.95                  68.29
+  full PRC-Emo prompt                                 65.15                  68.99
+
+========================================================================================================
+R3  component ablation (IEMOCAP, context+audio+visual, one change per row)
+========================================================================================================
+Row                                             n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+Full ProCL (reference)                          1          70.36          70.14          69.10
+- fusion (classifier only)                      1          66.85          67.19          66.47
+                                                  seed 42: removing this costs -2.94 W-F1 (McNemar p=0.0001, bootstrap p=0.0010)
+- class-balanced memory bank                    1          66.91          66.55          65.75
+                                                  seed 42: removing this costs -3.59 W-F1 (McNemar p=0.0002, bootstrap p=0.0010)
+- prototype contrastive loss                    1          70.61          70.35          69.01
+                                                  seed 42: removing this costs +0.21 W-F1 (McNemar p=0.7035, bootstrap p=0.6627)
+- supervised contrastive loss                   1          72.15          72.20          71.13
+                                                  seed 42: removing this costs +2.06 W-F1 (McNemar p=0.0215, bootstrap p=0.9985)
+- fusion (prototypes only)                      1          67.10          67.26          66.36
+                                                  seed 42: removing this costs -2.88 W-F1 (McNemar p=0.0005, bootstrap p=0.0025)
+
+========================================================================================================
+C3  mouth Action Units removed (IEMOCAP; AU10/AU25/AU26, 34.5% of detected units)
+========================================================================================================
+Row                                             n           Acc.           W-F1       Macro-F1
+--------------------------------------------------------------------------------------------------------
+ProCL, all Action Units (reference)             1          70.36          70.14          69.10
+ProCL, mouth units removed                      1          69.07          68.94          67.94
+Generative, mouth units removed                 1          70.30          70.20          69.73

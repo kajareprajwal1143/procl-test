@@ -1,0 +1,376 @@
+{
+ "iemocap": {
+  "rules": {
+   "affect-incongruent (sarcasm-like)": "surface wording carries one polarity while the gold label carries the opposite (positive lexicon with a negative gold, or negative lexicon with a positive gold)",
+   "emotional shift": "gold label differs from the previous utterance's gold label",
+   "emotional continuation": "gold label equals the previous utterance's gold label",
+   "short generic turn": "three words or fewer",
+   "long turn": "more than 25 words",
+   "confusable intensity pair": "gold is in a pair the literature reports as routinely confused (happy/excited, angry/frustrated on IEMOCAP; anger/disgust, surprise/joy, sadness/fear on MELD)",
+   "rare class": "gold is a minority class (happy on IEMOCAP; fear or disgust on MELD)",
+   "neutral gold": "gold label is neutral"
+  },
+  "cohorts": {
+   "affect-incongruent (sarcasm-like)": {
+    "n": 86,
+    "acc": {
+     "ProCL ctx": 66.27906976744185,
+     "ProCL ctx_aud": 69.76744186046511,
+     "ProCL ctx_vis": 66.27906976744185,
+     "ProCL ctx_aud_vis": 67.44186046511628,
+     "Generative ctx+A/V(full prompt)": 60.0
+    }
+   },
+   "emotional shift": {
+    "n": 683,
+    "acc": {
+     "ProCL ctx": 59.297218155197655,
+     "ProCL ctx_aud": 59.88286969253294,
+     "ProCL ctx_vis": 60.32210834553441,
+     "ProCL ctx_aud_vis": 59.88286969253294,
+     "Generative ctx+A/V(full prompt)": 62.55506607929515
+    }
+   },
+   "emotional continuation": {
+    "n": 909,
+    "acc": {
+     "ProCL ctx": 74.58745874587459,
+     "ProCL ctx_aud": 77.66776677667767,
+     "ProCL ctx_vis": 77.33773377337734,
+     "ProCL ctx_aud_vis": 78.32783278327832,
+     "Generative ctx+A/V(full prompt)": 74.61368653421634
+    }
+   },
+   "short generic turn": {
+    "n": 333,
+    "acc": {
+     "ProCL ctx": 68.46846846846847,
+     "ProCL ctx_aud": 72.37237237237237,
+     "ProCL ctx_vis": 71.77177177177177,
+     "ProCL ctx_aud_vis": 72.07207207207207,
+     "Generative ctx+A/V(full prompt)": 74.3202416918429
+    }
+   },
+   "long turn": {
+    "n": 203,
+    "acc": {
+     "ProCL ctx": 69.45812807881774,
+     "ProCL ctx_aud": 73.39901477832512,
+     "ProCL ctx_vis": 72.41379310344827,
+     "ProCL ctx_aud_vis": 73.39901477832512,
+     "Generative ctx+A/V(full prompt)": 72.41379310344827
+    }
+   },
+   "confusable intensity pair": {
+    "n": 1239,
+    "acc": {
+     "ProCL ctx": 67.07021791767555,
+     "ProCL ctx_aud": 70.5407586763519,
+     "ProCL ctx_vis": 70.78288942695723,
+     "ProCL ctx_aud_vis": 70.5407586763519,
+     "Generative ctx+A/V(full prompt)": 65.88330632090762
+    }
+   },
+   "rare class": {
+    "n": 144,
+    "acc": {
+     "ProCL ctx": 50.0,
+     "ProCL ctx_aud": 53.47222222222222,
+     "ProCL ctx_vis": 63.19444444444444,
+     "ProCL ctx_aud_vis": 52.77777777777778,
+     "Generative ctx+A/V(full prompt)": 58.74125874125874
+    }
+   },
+   "neutral gold": {
+    "n": 384,
+    "acc": {
+     "ProCL ctx": 70.83333333333333,
+     "ProCL ctx_aud": 68.22916666666667,
+     "ProCL ctx_vis": 66.92708333333333,
+     "ProCL ctx_aud_vis": 69.79166666666667,
+     "Generative ctx+A/V(full prompt)": 81.25
+    }
+   }
+  },
+  "systems": {
+   "ProCL ctx": 1,
+   "ProCL ctx_aud": 1,
+   "ProCL ctx_vis": 1,
+   "ProCL ctx_aud_vis": 1,
+   "Generative ctx+A/V(full prompt)": 1
+  },
+  "examples": {
+   "procl_only": [
+    9,
+    21,
+    23,
+    25,
+    27,
+    35,
+    39,
+    41,
+    56,
+    59,
+    74,
+    77,
+    85,
+    153,
+    189,
+    237,
+    245,
+    257,
+    268,
+    282,
+    296,
+    299,
+    317,
+    318,
+    325,
+    350,
+    358,
+    383,
+    401,
+    409,
+    412,
+    429,
+    437,
+    448,
+    461,
+    462,
+    463,
+    464,
+    466,
+    476
+   ],
+   "gen_only": [
+    0,
+    7,
+    12,
+    18,
+    22,
+    28,
+    29,
+    30,
+    42,
+    47,
+    51,
+    87,
+    155,
+    157,
+    161,
+    180,
+    196,
+    218,
+    220,
+    222,
+    231,
+    235,
+    239,
+    241,
+    243,
+    256,
+    262,
+    265,
+    322,
+    323,
+    327,
+    334,
+    338,
+    344,
+    354,
+    364,
+    365,
+    366,
+    373,
+    389
+   ]
+  }
+ },
+ "meld": {
+  "rules": {
+   "affect-incongruent (sarcasm-like)": "surface wording carries one polarity while the gold label carries the opposite (positive lexicon with a negative gold, or negative lexicon with a positive gold)",
+   "emotional shift": "gold label differs from the previous utterance's gold label",
+   "emotional continuation": "gold label equals the previous utterance's gold label",
+   "short generic turn": "three words or fewer",
+   "long turn": "more than 25 words",
+   "confusable intensity pair": "gold is in a pair the literature reports as routinely confused (happy/excited, angry/frustrated on IEMOCAP; anger/disgust, surprise/joy, sadness/fear on MELD)",
+   "rare class": "gold is a minority class (happy on IEMOCAP; fear or disgust on MELD)",
+   "neutral gold": "gold label is neutral"
+  },
+  "cohorts": {
+   "affect-incongruent (sarcasm-like)": {
+    "n": 54,
+    "acc": {
+     "ProCL ctx": 48.148148148148145,
+     "ProCL ctx_aud": 44.44444444444444,
+     "ProCL ctx_vis": 50.0,
+     "ProCL ctx_aud_vis": 48.148148148148145,
+     "Generative ctx+A/V(full prompt)": 40.74074074074074
+    }
+   },
+   "emotional shift": {
+    "n": 1353,
+    "acc": {
+     "ProCL ctx": 58.75831485587583,
+     "ProCL ctx_aud": 57.058388765705836,
+     "ProCL ctx_vis": 58.09312638580931,
+     "ProCL ctx_aud_vis": 58.240946045824096,
+     "Generative ctx+A/V(full prompt)": 63.57566765578635
+    }
+   },
+   "emotional continuation": {
+    "n": 977,
+    "acc": {
+     "ProCL ctx": 68.57727737973389,
+     "ProCL ctx_aud": 68.27021494370523,
+     "ProCL ctx_vis": 67.6560900716479,
+     "ProCL ctx_aud_vis": 69.29375639713409,
+     "Generative ctx+A/V(full prompt)": 78.21171634121275
+    }
+   },
+   "short generic turn": {
+    "n": 715,
+    "acc": {
+     "ProCL ctx": 71.74825174825175,
+     "ProCL ctx_aud": 70.76923076923077,
+     "ProCL ctx_vis": 71.46853146853147,
+     "ProCL ctx_aud_vis": 72.72727272727273,
+     "Generative ctx+A/V(full prompt)": 75.38461538461539
+    }
+   },
+   "long turn": {
+    "n": 38,
+    "acc": {
+     "ProCL ctx": 39.473684210526315,
+     "ProCL ctx_aud": 39.473684210526315,
+     "ProCL ctx_vis": 34.21052631578947,
+     "ProCL ctx_aud_vis": 44.73684210526316,
+     "Generative ctx+A/V(full prompt)": 63.1578947368421
+    }
+   },
+   "confusable intensity pair": {
+    "n": 1354,
+    "acc": {
+     "ProCL ctx": 58.567208271787294,
+     "ProCL ctx_aud": 59.67503692762186,
+     "ProCL ctx_vis": 58.27178729689808,
+     "ProCL ctx_aud_vis": 56.8685376661743,
+     "Generative ctx+A/V(full prompt)": 55.15196441808747
+    }
+   },
+   "rare class": {
+    "n": 118,
+    "acc": {
+     "ProCL ctx": 36.440677966101696,
+     "ProCL ctx_aud": 48.30508474576271,
+     "ProCL ctx_vis": 39.83050847457627,
+     "ProCL ctx_aud_vis": 31.35593220338983,
+     "Generative ctx+A/V(full prompt)": 27.586206896551722
+    }
+   },
+   "neutral gold": {
+    "n": 1256,
+    "acc": {
+     "ProCL ctx": 68.78980891719745,
+     "ProCL ctx_aud": 65.20700636942675,
+     "ProCL ctx_vis": 67.51592356687898,
+     "ProCL ctx_aud_vis": 70.62101910828025,
+     "Generative ctx+A/V(full prompt)": 86.18210862619809
+    }
+   }
+  },
+  "systems": {
+   "ProCL ctx": 1,
+   "ProCL ctx_aud": 1,
+   "ProCL ctx_vis": 1,
+   "ProCL ctx_aud_vis": 1,
+   "Generative ctx+A/V(full prompt)": 1
+  },
+  "examples": {
+   "procl_only": [
+    0,
+    4,
+    5,
+    6,
+    8,
+    9,
+    16,
+    18,
+    19,
+    31,
+    34,
+    54,
+    56,
+    74,
+    105,
+    127,
+    152,
+    159,
+    160,
+    165,
+    199,
+    206,
+    208,
+    220,
+    259,
+    273,
+    277,
+    278,
+    283,
+    300,
+    308,
+    324,
+    328,
+    352,
+    366,
+    377,
+    383,
+    427,
+    446,
+    447
+   ],
+   "gen_only": [
+    3,
+    25,
+    30,
+    37,
+    38,
+    52,
+    67,
+    78,
+    80,
+    101,
+    103,
+    108,
+    113,
+    114,
+    117,
+    129,
+    135,
+    136,
+    143,
+    155,
+    161,
+    175,
+    177,
+    183,
+    192,
+    196,
+    228,
+    236,
+    243,
+    253,
+    263,
+    281,
+    292,
+    298,
+    303,
+    314,
+    317,
+    326,
+    327,
+    329
+   ]
+  }
+ }
+}

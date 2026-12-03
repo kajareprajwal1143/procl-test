@@ -1,0 +1,758 @@
+{
+ "seed": 42,
+ "table1": {
+  "published": [
+   [
+    "MSE-Adapter [38]",
+    "ChatGLM3-6B, 2.63M adapter",
+    null,
+    null,
+    66.23,
+    65.13
+   ],
+   [
+    "CoG-BART [18]",
+    "BART-large",
+    66.71,
+    66.18,
+    65.95,
+    64.81
+   ],
+   [
+    "InstructERC [16]",
+    "LLaMA2-13B, LoRA",
+    null,
+    71.39,
+    null,
+    69.15
+   ],
+   [
+    "BiosERC [36]",
+    "LLaMA2-13B, LoRA",
+    null,
+    71.19,
+    null,
+    69.83
+   ],
+   [
+    "PRC-Emo [19], reported",
+    "Qwen2.5-7B / Qwen3-8B",
+    71.03,
+    71.95,
+    71.5,
+    70.44
+   ]
+  ],
+  "ours": [
+   [
+    "Ours (generative), text only",
+    "Qwen2.5-7B / Qwen3-8B",
+    70.24029574861368,
+    70.2715218858538,
+    70.49808429118774,
+    69.61145345704224
+   ],
+   [
+    "Ours (generative), audio descriptors",
+    "Qwen2.5-7B / Qwen3-8B",
+    71.34935304990758,
+    71.4970856183473,
+    70.0,
+    68.78067532630403
+   ],
+   [
+    "Ours (generative), visual descriptors",
+    "Qwen2.5-7B / Qwen3-8B",
+    70.67159581022797,
+    70.78866242168604,
+    70.38314176245211,
+    69.35898291852219
+   ],
+   [
+    "Ours (generative), A/V descriptors",
+    "Qwen2.5-7B / Qwen3-8B",
+    69.6241528034504,
+    69.56877024768872,
+    69.96168582375479,
+    68.98898993217156
+   ],
+   [
+    "Matched Qwen3 baseline",
+    "Cross entropy",
+    null,
+    null,
+    70.49808429118774,
+    69.61145345704224
+   ],
+   [
+    "Matched Qwen3 diagnostic",
+    "Focal loss",
+    null,
+    null,
+    69.46360153256705,
+    68.48384823408489
+   ]
+  ]
+ },
+ "table2": {
+  "published": [
+   [
+    "DAG-ERC [34]",
+    "Full",
+    67.53,
+    68.03,
+    63.98,
+    63.63
+   ],
+   [
+    "EmoBERTa [14]",
+    "Full",
+    null,
+    68.57,
+    null,
+    65.61
+   ],
+   [
+    "SACL-LSTM [8]",
+    "Full",
+    null,
+    69.22,
+    null,
+    66.45
+   ],
+   [
+    "CBERL [24]",
+    "Full",
+    69.36,
+    69.27,
+    67.78,
+    66.89
+   ],
+   [
+    "SPCL-CL-ERC [35]",
+    "Full",
+    null,
+    69.74,
+    null,
+    67.25
+   ]
+  ],
+  "ours": [
+   [
+    "ProCL: target, frozen",
+    "4.46M",
+    53.11152187307455,
+    52.365342026103555,
+    66.4367816091954,
+    64.29397033299892
+   ],
+   [
+    "ProCL: context, frozen",
+    "4.46M",
+    67.4060382008626,
+    66.49687910464453,
+    66.3984674329502,
+    64.71072007424043
+   ],
+   [
+    "ProCL: context + V, frozen",
+    "4.46M",
+    65.31115218730746,
+    64.53758927557523,
+    65.13409961685824,
+    63.39805007561093
+   ],
+   [
+    "ProCL: context + A, frozen",
+    "4.46M",
+    67.34442390634628,
+    67.0168804887244,
+    64.25287356321839,
+    62.37557000395607
+   ],
+   [
+    "ProCL: context + A/V, frozen",
+    "4.46M",
+    67.96056685150955,
+    67.62708190343696,
+    63.86973180076628,
+    62.151930837894476
+   ],
+   [
+    "ProCL: context + A, adapted + prototypes",
+    "19.9M",
+    69.99383857054838,
+    69.94171123068956,
+    62.337164750957854,
+    63.98635696634894
+   ],
+   [
+    "ProCL: context + A/V, adapted + prototypes",
+    "19.9M",
+    70.36352433764634,
+    70.13579447333781,
+    63.48659003831417,
+    64.58207627030662
+   ]
+  ],
+  "reproduced": [
+   {
+    "name": "SPCL-CL-ERC",
+    "iemocap": 66.79483585104731,
+    "meld": 64.54061634169466
+   },
+   {
+    "name": "EmoBERTa",
+    "iemocap": 67.44593703482133,
+    "meld": 64.00416260058304
+   }
+  ]
+ },
+ "table3": {
+  "published": [
+   [
+    "MMGCN [10]",
+    "T+A+V graph, continuous features",
+    66.22,
+    58.65
+   ],
+   [
+    "MultiDAG+CL [25]",
+    "T+A+V directed acyclic graph, curriculum",
+    69.08,
+    64.0
+   ],
+   [
+    "DER-GCN [1]",
+    "T+A+V graph with event relations",
+    69.4,
+    66.1
+   ],
+   [
+    "GraphSmile [17]",
+    "T+A+V graph, continuous features",
+    72.81,
+    66.71
+   ],
+   [
+    "BERT-ERC [30], best / student",
+    "Text only, past and future utterances",
+    "71.70 / 70.84",
+    "67.11 / 66.65"
+   ]
+  ],
+  "ours": [
+   [
+    "ProCL (ours)",
+    "Context + audio, adapted + prototypes",
+    69.94171123068956,
+    63.98635696634894
+   ],
+   [
+    "ProCL (ours)",
+    "Context + A/V, adapted + prototypes",
+    70.13579447333781,
+    64.58207627030662
+   ],
+   [
+    "Generative (ours)",
+    "PRC-Emo pipeline + audio descriptors",
+    71.4970856183473,
+    68.78067532630403
+   ],
+   [
+    "Generative (ours)",
+    "PRC-Emo pipeline + A/V descriptors",
+    69.56877024768872,
+    68.98898993217156
+   ]
+  ]
+ },
+ "table4": [
+  [
+   "iemocap",
+   "Reduced (context + cues)",
+   70.44757251820953,
+   67.31472213525976
+  ],
+  [
+   "iemocap",
+   "Full PRC-Emo prompt",
+   69.78012922818128,
+   69.56877024768872
+  ],
+  [
+   "meld",
+   "Reduced (context + cues)",
+   64.95102235594109,
+   68.29394488930308
+  ],
+  [
+   "meld",
+   "Full PRC-Emo prompt",
+   65.15394053019178,
+   68.98898993217156
+  ]
+ ],
+ "table5": {
+  "a": [
+   [
+    "ProCL head only",
+    "4.46M",
+    67.96056685150955,
+    67.62708190343696,
+    63.86973180076628,
+    62.151930837894476
+   ],
+   [
+    "ProCL + prototypes",
+    "4.53M",
+    66.35859519408503,
+    66.23641646806084,
+    62.1455938697318,
+    60.65733951850552
+   ],
+   [
+    "ProCL + adaptation",
+    "19.8M",
+    67.52926678989526,
+    67.86865647313462,
+    58.88888888888889,
+    61.18898748608459
+   ],
+   [
+    "ProCL + adaptation + prototypes",
+    "19.9M",
+    70.36352433764634,
+    70.13579447333781,
+    63.48659003831417,
+    64.58207627030662
+   ]
+  ],
+  "b": [
+   [
+    "Target only",
+    "19.9M",
+    54.40542205791744,
+    54.325191002989015,
+    60.53639846743295,
+    62.19783874510546
+   ],
+   [
+    "Context",
+    "19.9M",
+    67.96056685150955,
+    67.53354507736123,
+    63.48659003831417,
+    64.86164441969416
+   ],
+   [
+    "Context + visual",
+    "19.9M",
+    69.87060998151571,
+    70.01626975176933,
+    62.720306513409966,
+    64.37724640799854
+   ],
+   [
+    "Context + audio",
+    "19.9M",
+    69.99383857054838,
+    69.94171123068956,
+    62.337164750957854,
+    63.98635696634894
+   ],
+   [
+    "Context + audio + visual",
+    "19.9M",
+    70.36352433764634,
+    70.13579447333781,
+    63.48659003831417,
+    64.58207627030662
+   ]
+  ]
+ },
+ "table6": [
+  {
+   "comparison": "Adaptation vs. head only",
+   "iemocap": {
+    "delta": 0.24157456969767566,
+    "p": 0.7377685949775268,
+    "sig": false
+   },
+   "meld": {
+    "delta": -0.9629433518098907,
+    "p": 1.208808720788321e-06,
+    "sig": true
+   }
+  },
+  {
+   "comparison": "Prototypes vs. head only",
+   "iemocap": {
+    "delta": -1.3906654353761212,
+    "p": 0.02673517285597548,
+    "sig": true
+   },
+   "meld": {
+    "delta": -1.4945913193889595,
+    "p": 0.01705720483107409,
+    "sig": true
+   }
+  },
+  {
+   "comparison": "Adaptation + prototypes vs. head only",
+   "iemocap": {
+    "delta": 2.508712569900851,
+    "p": 0.02080923530954221,
+    "sig": true
+   },
+   "meld": {
+    "delta": 2.4301454324121465,
+    "p": 0.7173590846399782,
+    "sig": false
+   }
+  },
+  {
+   "comparison": "Context vs. target only",
+   "iemocap": {
+    "delta": 13.208354074372217,
+    "p": 3.0153763038047973e-24,
+    "sig": true
+   },
+   "meld": {
+    "delta": 2.6638056745887013,
+    "p": 0.002190430521682371,
+    "sig": true
+   }
+  },
+  {
+   "comparison": "Context + audio vs. context",
+   "iemocap": {
+    "delta": 2.408166153328338,
+    "p": 0.023062898871225347,
+    "sig": true
+   },
+   "meld": {
+    "delta": -0.8752874533452157,
+    "p": 0.11992448075351288,
+    "sig": false
+   }
+  },
+  {
+   "comparison": "Context + visual vs. context",
+   "iemocap": {
+    "delta": 2.4827246744080895,
+    "p": 0.03230137918287838,
+    "sig": true
+   },
+   "meld": {
+    "delta": -0.48439801169560326,
+    "p": 0.30982017651866683,
+    "sig": false
+   }
+  },
+  {
+   "comparison": "Context + audio vs. context + A/V",
+   "iemocap": {
+    "delta": -0.19408324264824728,
+    "p": 0.6426674253796115,
+    "sig": false
+   },
+   "meld": {
+    "delta": -0.5957193039576865,
+    "p": 0.12944297033282662,
+    "sig": false
+   }
+  }
+ ],
+ "table7": [
+  [
+   "Full ProCL",
+   "-",
+   70.36352433764634,
+   70.13579447333781,
+   69.1022728601737
+  ],
+  [
+   "- supervised contrastive loss",
+   "lambda1 = 0",
+   72.15033887861983,
+   72.19840424253599,
+   71.12800660589862
+  ],
+  [
+   "- class-balanced memory bank",
+   "in-batch SupCon only",
+   66.91312384473198,
+   66.54884280367762,
+   65.75133511567655
+  ],
+  [
+   "- prototype contrastive loss",
+   "lambda2 = 0",
+   70.60998151571165,
+   70.34672997969975,
+   69.00875614369649
+  ],
+  [
+   "- fusion (classifier only)",
+   "alpha = 1",
+   66.85150955021565,
+   67.19375709348695,
+   66.47324622905177
+  ],
+  [
+   "- fusion (prototypes only)",
+   "alpha = 0",
+   67.09796672828097,
+   67.25702502991552,
+   66.36175992585413
+  ]
+ ],
+ "table8": {
+  "iemocap": [
+   [
+    "Happy",
+    144,
+    52.23367697594502,
+    51.70068027210885,
+    52.77777777777778
+   ],
+   [
+    "Sad",
+    245,
+    82.44274809160305,
+    77.41935483870968,
+    88.16326530612245
+   ],
+   [
+    "Neutral",
+    384,
+    70.61923583662714,
+    71.46666666666667,
+    69.79166666666666
+   ],
+   [
+    "Angry",
+    170,
+    68.5851318944844,
+    57.89473684210527,
+    84.11764705882354
+   ],
+   [
+    "Excited",
+    299,
+    76.66098807495742,
+    78.125,
+    75.25083612040135
+   ],
+   [
+    "Frustrated",
+    381,
+    64.07185628742515,
+    74.56445993031359,
+    56.16797900262467
+   ]
+  ],
+  "meld": [
+   [
+    "Neutral",
+    1256,
+    76.33390705679862,
+    83.05243445692884,
+    70.62101910828027
+   ],
+   [
+    "Surprise",
+    281,
+    58.995137763371154,
+    54.166666666666664,
+    64.76868327402136
+   ],
+   [
+    "Fear",
+    50,
+    16.94915254237288,
+    14.705882352941178,
+    20.0
+   ],
+   [
+    "Sadness",
+    208,
+    44.921875,
+    37.82894736842105,
+    55.28846153846154
+   ],
+   [
+    "Joy",
+    402,
+    64.20047732696898,
+    61.69724770642202,
+    66.91542288557214
+   ],
+   [
+    "Disgust",
+    68,
+    32.142857142857146,
+    27.0,
+    39.705882352941174
+   ],
+   [
+    "Anger",
+    345,
+    51.94401244167963,
+    56.04026845637584,
+    48.40579710144928
+   ]
+  ]
+ },
+ "table9": [
+  [
+   "Generative, text only",
+   70.2715218858538,
+   69.6295135884368,
+   69.61145345704224,
+   55.12380974160212
+  ],
+  [
+   "Generative, audio descriptors",
+   71.4970856183473,
+   70.89088289563206,
+   68.78067532630403,
+   54.71779213906201
+  ],
+  [
+   "Generative, visual descriptors",
+   70.78866242168604,
+   70.07229264445503,
+   69.35898291852219,
+   55.416298510847575
+  ],
+  [
+   "Generative, A/V descriptors",
+   69.56877024768872,
+   69.12684926258554,
+   68.98898993217156,
+   54.113931792911984
+  ],
+  [
+   "ProCL head only (frozen), context + A/V",
+   67.62708190343696,
+   65.86610935864073,
+   62.151930837894476,
+   46.99749724749008
+  ],
+  [
+   "ProCL adapted + prototypes, context + A",
+   69.94171123068956,
+   68.81443786749483,
+   63.98635696634894,
+   50.93333903154026
+  ],
+  [
+   "ProCL adapted + prototypes, context + A/V",
+   70.13579447333781,
+   69.1022728601737,
+   64.58207627030662,
+   49.35534561057835
+  ]
+ ],
+ "table10": {
+  "dialogue": "1187",
+  "conditions": [
+   "Context",
+   "+A",
+   "+V",
+   "+A/V"
+  ],
+  "rows": [
+   {
+    "utt": 2,
+    "speaker": "Monica",
+    "text": "Yeah I can!  And don\u0092t think I don\u0092t, because I do! I mean all the time, you betcha!",
+    "gold": "joy",
+    "cells": {
+     "Context": "anger",
+     "+A": "anger",
+     "+V": "anger",
+     "+A/V": "joy"
+    },
+    "correct": [
+     "+A/V"
+    ],
+    "audio": "high-pitched, stable speech with high energy, shaky voice, slightly rough tone, and noticeable background noise.",
+    "visual": "Jaw drop (intensity: 2.81), Chin raiser (intensity: 2.71), Lip tightener (intensity: 2.63), Brow lowerer (intensity: 2.50), Inner brow raiser (intensity: 2.05), Outer brow raiser (intensity: 1.53), Upper lid raiser (intensity: 1.00)"
+   },
+   {
+    "utt": 3,
+    "speaker": "Rachel",
+    "text": "Monica. You\u0092ve, you\u0092ve done it right?",
+    "gold": "surprise",
+    "cells": {
+     "Context": "anger",
+     "+A": "surprise",
+     "+V": "anger",
+     "+A/V": "sadness"
+    },
+    "correct": [
+     "+A"
+    ],
+    "audio": "high-pitched, highly expressive speech with low energy, shaky voice, rough tone, and minimal background noise.",
+    "visual": "Lip corner depressor (intensity: 5.00), Lips part (intensity: 2.99), Inner brow raiser (intensity: 1.85), Outer brow raiser (intensity: 1.47), Lip stretcher (intensity: 1.27), Lid tightener (intensity: 1.25), Brow lowerer (intensity: 1.18), Cheek raiser (intensity: 1.07), Lip corner puller (intensity: 0.90)"
+   },
+   {
+    "utt": 4,
+    "speaker": "Monica",
+    "text": "Of course I have! What do you think, I\u0092m some 30 year old virgin?",
+    "gold": "anger",
+    "cells": {
+     "Context": "disgust",
+     "+A": "disgust",
+     "+V": "anger",
+     "+A/V": "joy"
+    },
+    "correct": [
+     "+V"
+    ],
+    "audio": "high-pitched, moderately expressive speech with high energy, stable voice, clear tone, and noticeable background noise.",
+    "visual": "Lid tightener (intensity: 3.49), Cheek raiser (intensity: 2.63), Lips part (intensity: 2.14), Jaw drop (intensity: 1.81), Lip corner puller (intensity: 1.78), Upper lip raiser (intensity: 1.67), Dimpler (intensity: 0.98)"
+   },
+   {
+    "utt": 7,
+    "speaker": "Monica",
+    "text": "It\u0092s not like, I haven\u0092t any opportunities.",
+    "gold": "anger",
+    "cells": {
+     "Context": "anger",
+     "+A": "neutral",
+     "+V": "neutral",
+     "+A/V": "neutral"
+    },
+    "correct": [
+     "Context"
+    ],
+    "audio": "moderate-pitched, moderately expressive speech with moderate energy, slightly unstable voice, slightly rough tone, and moderate background noise.",
+    "visual": "Jaw drop (intensity: 2.67), Lips part (intensity: 1.67), Lip corner depressor (intensity: 0.88)"
+   },
+   {
+    "utt": 10,
+    "speaker": "Monica",
+    "text": "He\u0092s not perfect, but umm, I think maybe I should just get it over with.",
+    "gold": "neutral",
+    "cells": {
+     "Context": "neutral",
+     "+A": "neutral",
+     "+V": "fear",
+     "+A/V": "neutral"
+    },
+    "correct": [
+     "Context",
+     "+A",
+     "+A/V"
+    ],
+    "audio": "low-pitched, stable speech with low energy, slightly unstable voice, rough tone, and minimal background noise.",
+    "visual": "Jaw drop (intensity: 1.35), Lips part (intensity: 1.25), Blink (intensity: 1.09), Chin raiser (intensity: 0.85)"
+   }
+  ]
+ }
+}

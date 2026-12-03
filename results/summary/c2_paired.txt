@@ -1,0 +1,112 @@
+
+================================================================================================
+C2 paired significance tests - IEMOCAP, seed 42
+================================================================================================
+
+Matched reduced input (ctx+audio+visual): ProCL vs generative   (n=1618 paired)
+  A c2__procl__iemocap__reduced__seed42          acc=70.64  W-F1=70.43
+  B c2__gen__iemocap__reduced__seed42            acc=67.31  W-F1=67.28
+  McNemar exact: A-only-correct=189  B-only-correct=135  p=0.003175
+  Bootstrap dW-F1 = +3.15  95% CI [+0.94, +5.35]  p=0.0046
+  => SIGNIFICANT (McNemar, alpha=0.05)
+
+Matched full PRC-Emo prompt: ProCL vs generative   (n=1618 paired)
+  A c2__procl__iemocap__full__seed42             acc=70.33  W-F1=69.76
+  B gen__iemocap__aud_vis__seed42                acc=69.53  W-F1=69.47
+  McNemar exact: A-only-correct=150  B-only-correct=137  p=0.4788
+  Bootstrap dW-F1 = +0.29  95% CI [-1.85, +2.40]  p=0.794
+  => NOT significant (McNemar, alpha=0.05)
+
+ProCL input effect: reduced minus full   (n=1623 paired)
+  A c2__procl__iemocap__reduced__seed42          acc=70.67  W-F1=70.45
+  B c2__procl__iemocap__full__seed42             acc=70.36  W-F1=69.78
+  McNemar exact: A-only-correct=135  B-only-correct=130  p=0.806
+  Bootstrap dW-F1 = +0.67  95% CI [-1.34, +2.72]  p=0.5256
+  => NOT significant (McNemar, alpha=0.05)
+
+Generative input effect: full minus reduced   (n=1618 paired)
+  A gen__iemocap__aud_vis__seed42                acc=69.53  W-F1=69.47
+  B c2__gen__iemocap__reduced__seed42            acc=67.31  W-F1=67.28
+  McNemar exact: A-only-correct=136  B-only-correct=100  p=0.02251
+  Bootstrap dW-F1 = +2.19  95% CI [+0.34, +4.09]  p=0.0192
+  => SIGNIFICANT (McNemar, alpha=0.05)
+
+================================================================================================
+Across seeds - IEMOCAP
+================================================================================================
+
+matched_reduced  (1/1 seeds)
+  dW-F1 per seed [42]: +3.15
+  mean dW-F1 = +3.15
+  McNemar p<0.05 in 1/1 seeds; sign consistent
+
+matched_full  (1/1 seeds)
+  dW-F1 per seed [42]: +0.29
+  mean dW-F1 = +0.29
+  McNemar p<0.05 in 0/1 seeds; sign consistent
+
+procl_input_effect  (1/1 seeds)
+  dW-F1 per seed [42]: +0.67
+  mean dW-F1 = +0.67
+  McNemar p<0.05 in 0/1 seeds; sign consistent
+
+gen_input_effect  (1/1 seeds)
+  dW-F1 per seed [42]: +2.19
+  mean dW-F1 = +2.19
+  McNemar p<0.05 in 1/1 seeds; sign consistent
+
+================================================================================================
+C2 paired significance tests - MELD, seed 42
+================================================================================================
+
+Matched reduced input (ctx+audio+visual): ProCL vs generative   (n=2601 paired)
+  A c2__procl__meld__reduced__seed42             acc=63.90  W-F1=64.95
+  B c2__gen__meld__reduced__seed42               acc=68.90  W-F1=68.36
+  McNemar exact: A-only-correct=191  B-only-correct=321  p=9.986e-09
+  Bootstrap dW-F1 = -3.41  95% CI [-5.08, -1.75]  p=0
+  => SIGNIFICANT (McNemar, alpha=0.05)
+
+Matched full PRC-Emo prompt: ProCL vs generative   (n=2601 paired)
+  A c2__procl__meld__full__seed42                acc=63.98  W-F1=65.20
+  B gen__meld__aud_vis__seed42                   acc=70.09  W-F1=69.13
+  McNemar exact: A-only-correct=175  B-only-correct=334  p=1.661e-12
+  Bootstrap dW-F1 = -3.93  95% CI [-5.55, -2.31]  p=0
+  => SIGNIFICANT (McNemar, alpha=0.05)
+
+ProCL input effect: reduced minus full   (n=2610 paired)
+  A c2__procl__meld__reduced__seed42             acc=63.91  W-F1=64.95
+  B c2__procl__meld__full__seed42                acc=63.91  W-F1=65.15
+  McNemar exact: A-only-correct=213  B-only-correct=213  p=1
+  Bootstrap dW-F1 = -0.20  95% CI [-1.70, +1.26]  p=0.7714
+  => NOT significant (McNemar, alpha=0.05)
+
+Generative input effect: full minus reduced   (n=2601 paired)
+  A gen__meld__aud_vis__seed42                   acc=70.09  W-F1=69.13
+  B c2__gen__meld__reduced__seed42               acc=68.90  W-F1=68.36
+  McNemar exact: A-only-correct=145  B-only-correct=114  p=0.0621
+  Bootstrap dW-F1 = +0.78  95% CI [-0.47, +2.01]  p=0.2218
+  => NOT significant (McNemar, alpha=0.05)
+
+================================================================================================
+Across seeds - MELD
+================================================================================================
+
+matched_reduced  (1/1 seeds)
+  dW-F1 per seed [42]: -3.41
+  mean dW-F1 = -3.41
+  McNemar p<0.05 in 1/1 seeds; sign consistent
+
+matched_full  (1/1 seeds)
+  dW-F1 per seed [42]: -3.93
+  mean dW-F1 = -3.93
+  McNemar p<0.05 in 1/1 seeds; sign consistent
+
+procl_input_effect  (1/1 seeds)
+  dW-F1 per seed [42]: -0.20
+  mean dW-F1 = -0.20
+  McNemar p<0.05 in 0/1 seeds; sign consistent
+
+gen_input_effect  (1/1 seeds)
+  dW-F1 per seed [42]: +0.78
+  mean dW-F1 = +0.78
+  McNemar p<0.05 in 0/1 seeds; sign consistent

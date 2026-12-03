@@ -1,0 +1,182 @@
+
+==================================================================================================================================
+IEMOCAP   ProCL ctx_aud_vis  vs  generative  vs  SPCL-CL-ERC  vs  EmoBERTa   1 seeds each
+==================================================================================================================================
+  SPCL-CL-ERC:
+  order gate: reconstruction == dump references for all 1 seeds (1622 rows)
+  map gate:   1622/1622 SPCL rows mapped, all golds agree; 1 of our 1623 rows have no SPCL counterpart
+  label map:  {'neu': 'neutral', 'fru': 'frustrated', 'ang': 'angry', 'sad': 'sad', 'exc': 'excited', 'hap': 'happy'}
+  EmoBERTa:
+  id gate:    all 1 seeds cover the same 1622 utterance ids
+  ref gate:   dump references == source-file labels for all seeds
+  map gate:   1622/1622 EmoBERTa rows mapped, all golds agree; 1 of our 1623 rows have no counterpart
+
+  all utterances (n=1617):  ProCL 70.3   generative 69.5   SPCL-CL-ERC 66.7   EmoBERTa 67.1
+  overall gap:  d(generative) +0.80   d(SPCL-CL-ERC) +3.65   d(EmoBERTa) +3.22
+
+  Per cohort. 'd' is the accuracy gap in that cohort; 'excess' is that gap minus
+  the same pair's gap over all utterances. p: paired t-test over seeds, df=4.
+  'McN' counts the seeds where exact McNemar on that cohort reaches p<0.05.
+
+cohort                                n  ProCL generati SPCL-CL- EmoBERTa   d gen  excess        p  McN  d spcl  excess        p  McN  d emob  excess        p  McN
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+affect-incongruent (sarcasm-like)    85   67.1     60.0     62.4     56.5   +7.06   +6.25        -   0/   +4.71   +1.06        -   0/  +10.59   +7.37        -   0/
+emotional shift                     681   59.8     62.6     61.2     61.5   -2.79   -3.59        -   0/   -1.47   -5.12        -   0/   -1.76   -4.98        -   0/
+emotional continuation              905   78.3     74.6     70.9     71.6   +3.76   +2.95        -   1/   +7.40   +3.75        -   1/   +6.74   +3.52        -   1/
+short generic turn                  330   72.1     74.2     66.7     68.8   -2.12   -2.93        -   0/   +5.45   +1.81        -   0/   +3.33   +0.12        -   0/
+long turn                           203   73.4     72.4     68.0     66.5   +0.99   +0.18        -   0/   +5.42   +1.77        -   0/   +6.90   +3.68        -   0/
+confusable intensity pair          1233   70.5     65.9     65.0     65.1   +4.62   +3.82        -   1/   +5.43   +1.79        -   1/   +5.35   +2.14        -   1/
+rare class                          142   52.8     58.5     53.5     58.5   -5.63   -6.44        -   0/   -0.70   -4.35        -   0/   -5.63   -8.85        -   0/
+neutral gold                        384   69.8     81.2     71.9     73.4  -11.46  -12.26        -   1/   -2.08   -5.73        -   0/   -3.65   -6.86        -   0/
+  * p < 0.05.  excess omitted where n < 30.
+
+  Unanimous disagreements vs generative (right on all 1 seeds / wrong on all 1):  ProCL-only 154, gen-only 141
+    procl_only (n=154):
+       confusable intensity pair                144   93.5%
+       emotional continuation                    89   57.8%
+       emotional shift                           60   39.0%
+       short generic turn                        25   16.2%
+       rare class                                20   13.0%
+       long turn                                 19   12.3%
+       affect-incongruent (sarcasm-like)         13    8.4%
+       neutral gold                              10    6.5%
+    other_only (n=141):
+       confusable intensity pair                 87   61.7%
+       emotional shift                           79   56.0%
+       emotional continuation                    55   39.0%
+       neutral gold                              54   38.3%
+       short generic turn                        32   22.7%
+       rare class                                28   19.9%
+       long turn                                 17   12.1%
+       affect-incongruent (sarcasm-like)          7    5.0%
+
+  Unanimous disagreements vs SPCL-CL-ERC (right on all 1 seeds / wrong on all 1):  ProCL-only 220, spcl-only 161
+    procl_only (n=220):
+       confusable intensity pair                185   84.1%
+       emotional continuation                   134   60.9%
+       emotional shift                           82   37.3%
+       short generic turn                        48   21.8%
+       neutral gold                              35   15.9%
+       rare class                                27   12.3%
+       long turn                                 27   12.3%
+       affect-incongruent (sarcasm-like)         10    4.5%
+    other_only (n=161):
+       confusable intensity pair                118   73.3%
+       emotional shift                           92   57.1%
+       emotional continuation                    67   41.6%
+       neutral gold                              43   26.7%
+       short generic turn                        30   18.6%
+       rare class                                28   17.4%
+       long turn                                 16    9.9%
+       affect-incongruent (sarcasm-like)          6    3.7%
+
+  Unanimous disagreements vs EmoBERTa (right on all 1 seeds / wrong on all 1):  ProCL-only 227, emoberta-only 175
+    procl_only (n=227):
+       confusable intensity pair                200   88.1%
+       emotional continuation                   136   59.9%
+       emotional shift                           84   37.0%
+       short generic turn                        46   20.3%
+       long turn                                 34   15.0%
+       neutral gold                              27   11.9%
+       rare class                                21    9.3%
+       affect-incongruent (sarcasm-like)         15    6.6%
+    other_only (n=175):
+       confusable intensity pair                134   76.6%
+       emotional shift                           96   54.9%
+       emotional continuation                    75   42.9%
+       neutral gold                              41   23.4%
+       short generic turn                        35   20.0%
+       rare class                                29   16.6%
+       long turn                                 20   11.4%
+       affect-incongruent (sarcasm-like)          6    3.4%
+
+==================================================================================================================================
+MELD   ProCL ctx_aud_vis  vs  generative  vs  SPCL-CL-ERC  vs  EmoBERTa   1 seeds each
+==================================================================================================================================
+  SPCL-CL-ERC:
+  order gate: reconstruction == dump references for all 1 seeds (2610 rows)
+  map gate:   2610/2610 SPCL rows mapped, all golds agree; 0 of our 2610 rows have no SPCL counterpart
+  label map:  {'surprise': 'surprise', 'anger': 'anger', 'neutral': 'neutral', 'joy': 'joy', 'sadness': 'sadness', 'fear': 'fear', 'disgust': 'disgust'}
+  EmoBERTa:
+  id gate:    all 1 seeds cover the same 2610 utterance ids
+  ref gate:   dump references == source-file labels for all seeds
+  map gate:   2610/2610 EmoBERTa rows mapped, all golds agree; 0 of our 2610 rows have no counterpart
+
+  all utterances (n=2601):  ProCL 63.5   generative 70.1   SPCL-CL-ERC 64.0   EmoBERTa 63.9
+  overall gap:  d(generative) -6.61   d(SPCL-CL-ERC) -0.54   d(EmoBERTa) -0.46
+
+  Per cohort. 'd' is the accuracy gap in that cohort; 'excess' is that gap minus
+  the same pair's gap over all utterances. p: paired t-test over seeds, df=4.
+  'McN' counts the seeds where exact McNemar on that cohort reaches p<0.05.
+
+cohort                                n  ProCL generati SPCL-CL- EmoBERTa   d gen  excess        p  McN  d spcl  excess        p  McN  d emob  excess        p  McN
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+affect-incongruent (sarcasm-like)    54   48.1     40.7     44.4     44.4   +7.41  +14.02        -   0/   +3.70   +4.24        -   0/   +3.70   +4.17        -   0/
+emotional shift                    1348   58.2     63.6     57.6     59.1   -5.34   +1.27        -   1/   +0.67   +1.21        -   0/   -0.82   -0.35        -   0/
+emotional continuation              973   69.3     78.2     72.4     70.4   -8.94   -2.33        -   1/   -3.08   -2.54        -   1/   -1.13   -0.67        -   0/
+short generic turn                  715   72.7     75.4     69.5     72.2   -2.66   +3.96        -   0/   +3.22   +3.76        -   1/   +0.56   +1.02        -   0/
+long turn                            38   44.7     63.2     50.0     39.5  -18.42  -11.81        -   0/   -5.26   -4.72        -   0/   +5.26   +5.72        -   0/
+confusable intensity pair          1349   56.9     55.2     55.6     53.7   +1.78   +8.39        -   0/   +1.33   +1.87        -   0/   +3.26   +3.72        -   1/
+rare class                          116   31.0     27.6     29.3     20.7   +3.45  +10.06        -   0/   +1.72   +2.26        -   0/  +10.34  +10.81        -   1/
+neutral gold                       1252   70.5     86.2     73.1     75.0  -15.65   -9.04        -   1/   -2.56   -2.02        -   1/   -4.47   -4.01        -   1/
+  * p < 0.05.  excess omitted where n < 30.
+
+  Unanimous disagreements vs generative (right on all 1 seeds / wrong on all 1):  ProCL-only 184, gen-only 356
+    procl_only (n=184):
+       confusable intensity pair                158   85.9%
+       emotional shift                          120   65.2%
+       emotional continuation                    48   26.1%
+       short generic turn                        42   22.8%
+       neutral gold                              26   14.1%
+       rare class                                12    6.5%
+       affect-incongruent (sarcasm-like)          6    3.3%
+       long turn                                  2    1.1%
+    other_only (n=356):
+       neutral gold                             222   62.4%
+       emotional shift                          192   53.9%
+       emotional continuation                   135   37.9%
+       confusable intensity pair                134   37.6%
+       short generic turn                        61   17.1%
+       long turn                                  9    2.5%
+       rare class                                 8    2.2%
+       affect-incongruent (sarcasm-like)          2    0.6%
+
+  Unanimous disagreements vs SPCL-CL-ERC (right on all 1 seeds / wrong on all 1):  ProCL-only 268, spcl-only 282
+    procl_only (n=268):
+       emotional shift                          168   62.7%
+       confusable intensity pair                164   61.2%
+       neutral gold                             104   38.8%
+       emotional continuation                    73   27.2%
+       short generic turn                        73   27.2%
+       rare class                                16    6.0%
+       affect-incongruent (sarcasm-like)          6    2.2%
+       long turn                                  3    1.1%
+    other_only (n=282):
+       emotional shift                          159   56.4%
+       confusable intensity pair                146   51.8%
+       neutral gold                             136   48.2%
+       emotional continuation                   103   36.5%
+       short generic turn                        50   17.7%
+       rare class                                14    5.0%
+       long turn                                  5    1.8%
+       affect-incongruent (sarcasm-like)          4    1.4%
+
+  Unanimous disagreements vs EmoBERTa (right on all 1 seeds / wrong on all 1):  ProCL-only 311, emoberta-only 323
+    procl_only (n=311):
+       confusable intensity pair                203   65.3%
+       emotional shift                          182   58.5%
+       neutral gold                             108   34.7%
+       emotional continuation                    96   30.9%
+       short generic turn                        75   24.1%
+       rare class                                20    6.4%
+       affect-incongruent (sarcasm-like)          8    2.6%
+       long turn                                  8    2.6%
+    other_only (n=323):
+       emotional shift                          193   59.8%
+       neutral gold                             164   50.8%
+       confusable intensity pair                159   49.2%
+       emotional continuation                   107   33.1%
+       short generic turn                        71   22.0%
+       rare class                                 8    2.5%
+       affect-incongruent (sarcasm-like)          6    1.9%
+       long turn                                  6    1.9%

@@ -1,0 +1,11 @@
+{
+  "final_full": {
+    "test_final_full_weighted-f1": 0.6935898291852218,
+    "test_final_full_macro-f1": 0.5541629851084757,
+    "test_final_full_accuracy": 0.7038314176245211,
+    "test_final_full_runtime": 882.8077,
+    "test_final_full_samples_per_second": 2.956,
+    "test_final_full_steps_per_second": 2.956,
+    "epoch": 1.9986886965643849
+  }
+}

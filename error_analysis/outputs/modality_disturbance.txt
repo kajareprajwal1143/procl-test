@@ -1,0 +1,164 @@
+
+========================================================================================================
+IEMOCAP   does adding a channel disturb the prediction?   seed 42 only, n=1623
+========================================================================================================
+
+  Per-seed effect of each channel relative to context only.
+  win  = context wrong, context+channel right;  loss = context right, context+channel wrong.
+
+  channel                   wins            losses             net  t-test p  per-seed net
+  audio                      116                83             +33         -  (sign test p=0.0231)
+  face                       114                83             +31         -  (sign test p=0.0323)
+  audio+face                 120                81             +39         -  (sign test p=0.0072)
+
+  CHANNEL-ATTRIBUTABLE rows: context correct on seed 42 and context+channel wrong on it.
+  On a single seed these cannot be separated from an unlucky run -- the five-seed report applies the stricter 'wrong on every seed' screen. Base rates over the whole test set are given for comparison.
+
+  --- audio ---  broken 83, fixed 116  (sign test p=0.0231)
+      arousal of the new prediction: 46 too high, 36 too low, 1 level  -> escalation share 56.1% (context's own errors escalate 55.1% of the time)
+      prosody phrases over-represented on broken rows (share minus corpus share):
+         slightly unstable voice                        41.0%  (+8.0 pts)
+         low energy                                     39.8%  (+6.7 pts)
+         moderately expressive speech                   38.6%  (+5.6 pts)
+         noticeable background noise                    38.6%  (+4.5 pts)
+      most common corruptions: excited -> happy (13), frustrated -> angry (10), happy -> excited (9), sad -> frustrated (8), neutral -> happy (7)
+      cohort membership of broken rows: confusable intensity pair 81%, emotional shift 55%, emotional continuation 43%, neutral gold 19%
+  --- face ---  broken 83, fixed 114  (sign test p=0.0323)
+      arousal of the new prediction: 44 too high, 36 too low, 3 level  -> escalation share 55.0% (context's own errors escalate 55.1% of the time)
+      top facial unit is an articulation AU (jaw drop, lips part, chin raiser...): 57.8% of broken rows vs 58.7% of the corpus
+      most common corruptions: neutral -> frustrated (19), sad -> frustrated (14), excited -> happy (9), angry -> frustrated (9), neutral -> happy (6)
+      cohort membership of broken rows: confusable intensity pair 70%, emotional shift 55%, emotional continuation 43%, neutral gold 30%
+  --- audio+face ---  broken 81, fixed 120  (sign test p=0.0072)
+      arousal of the new prediction: 42 too high, 39 too low, 0 level  -> escalation share 51.9% (context's own errors escalate 55.1% of the time)
+      top facial unit is an articulation AU (jaw drop, lips part, chin raiser...): 49.4% of broken rows vs 58.7% of the corpus
+      prosody phrases over-represented on broken rows (share minus corpus share):
+         low energy                                     39.5%  (+6.5 pts)
+         minimal background noise                       37.0%  (+4.0 pts)
+         low-pitched                                    37.0%  (+4.0 pts)
+         rough tone                                     37.0%  (+3.0 pts)
+      most common corruptions: excited -> happy (14), frustrated -> angry (10), happy -> excited (8), neutral -> sad (8), excited -> neutral (7)
+      cohort membership of broken rows: confusable intensity pair 78%, emotional shift 57%, emotional continuation 42%, neutral gold 22%
+
+  Fusion behaviour on seed 42:
+      both single channels wrong, fused right (repair):        29.0 ± 0.0   of 369
+      both single channels right, fused wrong (harm):          29.0 ± 0.0   of 1016
+      exactly one channel right, fused right (kept):          126.0 ± 0.0
+      net repair minus harm: +0.0 per seed
+      On this seed, of 369 rows where both channels are wrong on every seed, fusion is right on every seed for 29 and on at least one seed for 29; of 1016 rows where both are right on every seed, fusion is wrong on every seed for 29 and on at least one for 29. So fusion neither reliably repairs nor reliably breaks a case -- it reshuffles which ones it gets.
+
+  Worked examples (context right on seed 42, channel wrong on it):
+    [audio]
+      [WILLIAM] "Guess what?"
+         gold=excited  context=excited (5/5)  ctx_aud=happy (0/5)
+         A: - low-pitched, stable speech with low energy, stable voice, rough tone, and moderate background noise.
+      [WILLIAM] "It will be perfect."
+         gold=excited  context=excited (5/5)  ctx_aud=happy (0/5)
+         A: - low-pitched, stable speech with low energy, slightly unstable voice, rough tone, and moderate background noise.
+      [ELIZABETH] "I don't think there's anything we can do."
+         gold=sad  context=sad (5/5)  ctx_aud=frustrated (0/5)
+         A: - high-pitched, moderately expressive speech with high energy, shaky voice, slightly rough tone, and noticeable backgrou
+    [face]
+      [ELIZABETH] "Okay good. I I assumed."
+         gold=excited  context=excited (5/5)  ctx_vis=happy (0/5)
+         V: - Lip stretcher (intensity: 2.27), Inner brow raiser (intensity: 2.05), Outer brow raiser (intensity: 1.95), Nose wrinkl
+      [WILLIAM] "I'll tell them I'm sick and that you can't leave something."
+         gold=sad  context=sad (5/5)  ctx_vis=frustrated (0/5)
+         V: - Dimpler (intensity: 2.50), Brow lowerer (intensity: 2.07), Chin raiser (intensity: 1.73), Jaw drop (intensity: 1.62), 
+      [WILLIAM] "It's not fair."
+         gold=sad  context=sad (5/5)  ctx_vis=frustrated (0/5)
+         V: - Jaw drop (intensity: 1.65), Lips part (intensity: 1.36), Brow lowerer (intensity: 1.15)
+    [audio+face]
+      [WILLIAM] "Guess what?"
+         gold=excited  context=excited (5/5)  ctx_aud_vis=happy (0/5)
+         A: - low-pitched, stable speech with low energy, stable voice, rough tone, and moderate background noise.
+         V: - Lip corner puller (intensity: 1.22), Outer brow raiser (intensity: 1.16), Lips part (intensity: 1.14), Lid tightener (
+      [WILLIAM] "Wasn't that great? I didn't want it to be too hokey.but- but- She liked it.She liked"
+         gold=happy  context=happy (5/5)  ctx_aud_vis=excited (0/5)
+         A: - high-pitched, highly expressive speech with high energy, shaky voice, rough tone, and noticeable background noise.
+         V: - Cheek raiser (intensity: 2.39), Lip corner puller (intensity: 2.38), Upper lip raiser (intensity: 1.65), Lid tightener
+      [WILLIAM] "It will be perfect."
+         gold=excited  context=excited (5/5)  ctx_aud_vis=happy (0/5)
+         A: - low-pitched, stable speech with low energy, slightly unstable voice, rough tone, and moderate background noise.
+         V: - Lip corner puller (intensity: 2.07), Dimpler (intensity: 1.61), Upper lip raiser (intensity: 1.56), Cheek raiser (inte
+
+========================================================================================================
+MELD   does adding a channel disturb the prediction?   seed 42 only, n=2610
+========================================================================================================
+
+  Per-seed effect of each channel relative to context only.
+  win  = context wrong, context+channel right;  loss = context right, context+channel wrong.
+
+  channel                   wins            losses             net  t-test p  per-seed net
+  audio                      159               189             -30         -  (sign test p=0.1199)
+  face                       165               185             -20         -  (sign test p=0.3098)
+  audio+face                 210               210              +0         -  (sign test p=1.0000)
+
+  CHANNEL-ATTRIBUTABLE rows: context correct on seed 42 and context+channel wrong on it.
+  On a single seed these cannot be separated from an unlucky run -- the five-seed report applies the stricter 'wrong on every seed' screen. Base rates over the whole test set are given for comparison.
+
+  --- audio ---  broken 189, fixed 159  (sign test p=0.1199)
+      arousal of the new prediction: 116 too high, 66 too low, 7 level  -> escalation share 63.7% (context's own errors escalate 62.7% of the time)
+      prosody phrases over-represented on broken rows (share minus corpus share):
+         low-pitched                                    39.7%  (+6.6 pts)
+         shaky voice                                    40.2%  (+6.1 pts)
+         high energy                                    39.2%  (+5.5 pts)
+         highly expressive speech                       39.2%  (+4.6 pts)
+      most common corruptions: neutral -> joy (41), neutral -> surprise (24), neutral -> sadness (16), neutral -> fear (10), anger -> disgust (9)
+      cohort membership of broken rows: emotional shift 62%, neutral gold 57%, confusable intensity pair 43%, emotional continuation 30%
+  --- face ---  broken 185, fixed 165  (sign test p=0.3098)
+      arousal of the new prediction: 121 too high, 54 too low, 10 level  -> escalation share 69.1% (context's own errors escalate 62.7% of the time)
+      top facial unit is an articulation AU (jaw drop, lips part, chin raiser...): 42.2% of broken rows vs 42.2% of the corpus
+      most common corruptions: neutral -> surprise (33), neutral -> joy (19), neutral -> anger (14), neutral -> sadness (14), neutral -> fear (12)
+      cohort membership of broken rows: emotional shift 57%, neutral gold 52%, confusable intensity pair 48%, emotional continuation 34%
+  --- audio+face ---  broken 210, fixed 210  (sign test p=1.0000)
+      arousal of the new prediction: 101 too high, 100 too low, 9 level  -> escalation share 50.2% (context's own errors escalate 62.7% of the time)
+      top facial unit is an articulation AU (jaw drop, lips part, chin raiser...): 40.5% of broken rows vs 42.2% of the corpus
+      prosody phrases over-represented on broken rows (share minus corpus share):
+         moderately expressive speech                   38.6%  (+5.0 pts)
+         low-pitched                                    37.6%  (+4.5 pts)
+         noticeable background noise                    36.7%  (+3.0 pts)
+         shaky voice                                    36.7%  (+2.6 pts)
+      most common corruptions: neutral -> joy (28), neutral -> sadness (26), joy -> neutral (18), neutral -> surprise (16), anger -> sadness (13)
+      cohort membership of broken rows: emotional shift 59%, confusable intensity pair 57%, neutral gold 43%, emotional continuation 32%
+
+  Fusion behaviour on seed 42:
+      both single channels wrong, fused right (repair):       101.0 ± 0.0   of 823
+      both single channels right, fused wrong (harm):          96.0 ± 0.0   of 1477
+      exactly one channel right, fused right (kept):          175.0 ± 0.0
+      net repair minus harm: +5.0 per seed
+      On this seed, of 823 rows where both channels are wrong on every seed, fusion is right on every seed for 101 and on at least one seed for 101; of 1477 rows where both are right on every seed, fusion is wrong on every seed for 96 and on at least one for 96. So fusion neither reliably repairs nor reliably breaks a case -- it reshuffles which ones it gets.
+
+  Worked examples (context right on seed 42, channel wrong on it):
+    [audio]
+      [Mark] "Why do all youre coffee mugs have numbers on the bottom?"
+         gold=surprise  context=surprise (5/5)  ctx_aud=neutral (0/5)
+         A: - low-pitched, highly expressive speech with low energy, shaky voice, rough tone, and minimal background noise.
+      [Phoebe] "Yeah. I really like his glasses."
+         gold=neutral  context=neutral (5/5)  ctx_aud=joy (0/5)
+         A: - high-pitched, highly expressive speech with moderate energy, slightly unstable voice, clear tone, and moderate backgro
+      [Monica] "What?"
+         gold=neutral  context=neutral (5/5)  ctx_aud=surprise (0/5)
+         A: - high-pitched, stable speech with low energy, shaky voice, rough tone, and minimal background noise.
+    [face]
+      [Joey] "Push!"
+         gold=joy  context=joy (5/5)  ctx_vis=anger (0/5)
+         V: - Chin raiser (intensity: 3.93), Jaw drop (intensity: 2.56), Inner brow raiser (intensity: 2.00), Lip stretcher (intensi
+      [Monica] "What?"
+         gold=neutral  context=neutral (5/5)  ctx_vis=surprise (0/5)
+         V: - Jaw drop (intensity: 4.39), Lips part (intensity: 1.28)
+      [Phoebe] "Oh."
+         gold=neutral  context=neutral (5/5)  ctx_vis=surprise (0/5)
+         V: - Chin raiser (intensity: 2.88), Upper lid raiser (intensity: 2.85), Lid tightener (intensity: 1.62), Jaw drop (intensit
+    [audio+face]
+      [Joey] "Push!"
+         gold=joy  context=joy (5/5)  ctx_aud_vis=anger (0/5)
+         A: - high-pitched, stable speech with high energy, shaky voice, rough tone, and noticeable background noise.
+         V: - Chin raiser (intensity: 3.93), Jaw drop (intensity: 2.56), Inner brow raiser (intensity: 2.00), Lip stretcher (intensi
+      [Monica] "What?"
+         gold=neutral  context=neutral (5/5)  ctx_aud_vis=surprise (0/5)
+         A: - high-pitched, stable speech with low energy, shaky voice, rough tone, and minimal background noise.
+         V: - Jaw drop (intensity: 4.39), Lips part (intensity: 1.28)
+      [Monica] "Oh well, its not so bad."
+         gold=neutral  context=neutral (5/5)  ctx_aud_vis=sadness (0/5)
+         A: - high-pitched, stable speech with high energy, stable voice, clear tone, and noticeable background noise.
+         V: - Lip corner depressor (intensity: 3.77), Upper lip raiser (intensity: 3.47), Chin raiser (intensity: 2.39), Brow lowere
