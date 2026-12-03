@@ -48,7 +48,29 @@ and **Figure 2**.
 
 Not a missing artifact. Every run those tables name is committed and loads — it
 just yields a different number. The cause is internal to the paper: **it carries
-two number sets for the same runs.**
+two number sets for the same runs**, from two different campaigns.
+
+**Where the second set comes from.** Those three tables reproduce the values of
+an *earlier submission* of this work, carried into this appendix unchanged, while
+Tables 5, 8, 9, 10, 11, 13 and 16 were regenerated from the current campaign. The
+earlier round's own results document listed each submitted value beside a fresh
+five-seed re-run of the same configuration; the submitted column of that document
+matches this appendix exactly:
+
+| Appendix table | Values identical to the earlier submission's column |
+|---|---|
+| Table 7 | **27 / 27** |
+| Table 3 | **8 / 8** |
+| Table 4 (rows traceable to that document) | **6 / 6** |
+
+A different random seed was ruled out directly: across all five seeds of the
+campaign (42–46), **no seed reproduces any row** of Tables 3, 4 or 7, and the
+closest seed changes from row to row. Table 4's *frozen* rows are not in that
+document either, so they come from the earlier submission's own table, which is
+not in this repository.
+
+This is why the repository cannot be made to agree with those three tables: the
+runs behind them are not part of this campaign and were superseded by it.
 
 | Configuration | Tables 4 / 7 | Tables 5 / 11 | This repo |
 |---|---|---|---|
@@ -81,6 +103,29 @@ recompute from those arrays to the stored value for all 28. Tables 5, 8, 9, 10,
 is a third set again — in which the focal-loss row (69.96 / 68.99) is *exactly*
 what `gen__meld__aud_vis__seed42` scores, while the real focal run
 `t3__gen__meld__focal__seed42` scores 69.46 / 68.48.
+
+### One claim the earlier round had already revised
+
+The earlier results document singled out the very row this appendix still uses as
+its headline. Its note reads, in substance: the submitted "ProCL: adapted +
+prototypes" pair (70.98 / 70.85) was the *context + audio* row; over five seeds
+context + audio falls to **69.61 ± 1.33** W-F1, *below* SPCL-CL-ERC's 69.74,
+while context + audio + visual holds at **70.13 ± 0.74** and clears all five
+discriminative baselines. Its conclusion was to make context + A/V the headline
+instead.
+
+The current appendix keeps context + audio and its margin. That margin depends on
+which set is used:
+
+| Source for ProCL ctx+A, IEMOCAP W-F1 | Value | vs SPCL-CL-ERC 69.74 |
+|---|---|---|
+| as printed in Tables 4 / 7 | 70.85 | **+1.11** |
+| this repository, seed 42 | 69.94 | **+0.20** |
+| five-seed mean (earlier round's re-run) | 69.61 ± 1.33 | **−0.13** |
+
+§5.1 and the conclusion both state the +1.11. Nothing in this repository supports
+it, and the five-seed figure reverses its sign. Flagged here because it is a
+superiority claim, not a rounding difference; the fix is the authors' to make.
 
 **Figure 2** is already explained inside the repository:
 `results/summary/geometry.json` records that the printed silhouettes "came from

@@ -264,6 +264,42 @@ S += [grid([[Paragraph(x, CELLB) if i==0 else Paragraph(x, CELL) for x in row]
         "the stored value for all 28 &ndash; the numbers are self-certifying. Tables 5, 8, 9, 10, 11, 13 and 16 "
         "all sit on that same set. Tables 4 and 7 are the outliers, and Table 3 is a third set again.", BODY)]
 
+S += [P("4.3&nbsp;&nbsp;Where the second set comes from", H3),
+      P("Tables 3, 4 and 7 reproduce the values of an <b>earlier submission</b> of this work, carried into "
+        "this appendix unchanged, while Tables 5, 8, 9, 10, 11, 13 and 16 were regenerated from the current "
+        "campaign. The earlier round's results document listed each submitted value beside a fresh five-seed "
+        "re-run of the same configuration, and its submitted column matches this appendix exactly:", BODY)]
+prov = [["Appendix table", "Values identical to the earlier submission's column"],
+        ["Table 7", "27 / 27"],
+        ["Table 3", "8 / 8"],
+        ["Table 4 (rows traceable to that document)", "6 / 6"]]
+S += [grid([[Paragraph(x, CELLB) if i==0 else Paragraph(x, CELL) for x in row]
+            for i,row in enumerate(prov)], [74*mm, 68*mm]), Spacer(1,2*mm),
+      P("A different random seed was ruled out directly: across all five seeds of the campaign (42&ndash;46) "
+        "<b>no seed reproduces any row</b> of Tables 3, 4 or 7, and the closest seed changes from row to row. "
+        "Table 4's <i>frozen</i> rows are not in that document either, so they come from the earlier "
+        "submission's own table, which is not in this repository. This is why no artifact here can be made to "
+        "agree with those three tables: the runs behind them are not part of this campaign and were "
+        "superseded by it.", BODY)]
+
+S += [P("4.4&nbsp;&nbsp;One claim the earlier round had already revised", H3),
+      P("That same document singled out the row this appendix still uses as its headline. Its note reads, in "
+        "substance: the submitted &ldquo;ProCL: adapted + prototypes&rdquo; pair (70.98 / 70.85) was the "
+        "<i>context + audio</i> row; over five seeds context + audio falls to <b>69.61 &plusmn; 1.33</b> W-F1, "
+        "<i>below</i> SPCL-CL-ERC's 69.74, while context + audio + visual holds at <b>70.13 &plusmn; 0.74</b> "
+        "and clears all five discriminative baselines. Its conclusion was to make context + A/V the headline "
+        "instead. The current appendix keeps context + audio and its margin:", BODY)]
+marg = [["Source for ProCL ctx+A, IEMOCAP W-F1", "Value", "vs SPCL-CL-ERC 69.74"],
+        ["as printed in Tables 4 / 7", "70.85", "+1.11"],
+        ["this repository, seed 42", "69.94", "+0.20"],
+        ["five-seed mean (earlier round's re-run)", "69.61 \u00b1 1.33", "-0.13"]]
+S += [grid([[Paragraph(x, CELLB) if i==0 else Paragraph(x, CELL) for x in row]
+            for i,row in enumerate(marg)], [66*mm, 30*mm, 38*mm],
+           align={1:"RIGHT",2:"RIGHT"}), Spacer(1,2*mm),
+      P("Section 5.1 and the conclusion both state the +1.11. Nothing in this repository supports it, and the "
+        "five-seed figure reverses its sign. Noted here because it is a superiority claim rather than a "
+        "rounding difference; the fix is the authors' to make.", BODY)]
+
 S += [PageBreak()]
 
 # ---- part 5: numbering

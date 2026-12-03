@@ -248,6 +248,23 @@ Table 3 is a third set again: its focal-loss row (69.96 / 68.99) is exactly what
 `gen__meld__aud_vis__seed42` scores, while the real focal run
 `t3__gen__meld__focal__seed42` scores 69.46 / 68.48.
 
+**Where those numbers come from.** Tables 3, 4 and 7 reproduce the values of an
+earlier submission of this work, carried into the appendix unchanged, while
+Tables 5, 8, 9, 10, 11, 13 and 16 were regenerated from the current campaign.
+The earlier round's results document listed each submitted value beside a fresh
+five-seed re-run; its submitted column matches this appendix exactly — 27/27 of
+Table 7's values, 8/8 of Table 3's, and 6/6 of Table 4's traceable rows. A
+different seed was ruled out directly: across seeds 42–46, no seed reproduces
+any row of those three tables, and the closest seed changes from row to row. The
+runs behind them are therefore not part of this campaign, which is why no
+artifact here can agree with them.
+
+That earlier round had also already revised the headline row these tables feed:
+over five seeds, ProCL context + audio falls to 69.61 ± 1.33 W-F1 — below
+SPCL-CL-ERC's 69.74 — while context + audio + visual holds at 70.13 ± 0.74. §5.1
+and the conclusion state a +1.11 margin for context + audio over SPCL-CL-ERC;
+seed 42 here gives +0.20 and the five-seed mean gives −0.13. See `AUDIT.md`.
+
 Figure 2's silhouettes come from separate single-seed runs, as
 `results/summary/geometry.json` and `scripts/figure3_geometry.py` already record;
 the direction and the qualitative claim hold in both.
