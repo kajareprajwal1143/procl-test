@@ -24,11 +24,12 @@ is withheld and how to restore it from your own licensed copy.
 | | |
 |---|---|
 | **`PAPER_ARTIFACTS.md`** | which file backs which table and which part of the analysis — **read this first** |
+| **`AUDIT.md`** | paper → repository consistency audit: 370 appendix values re-checked, what reproduces and what does not |
 | `results/` | every run's metrics and full per-utterance predictions |
 | `qualitative/`, `error_analysis/`, `paper_tables/` | the qualitative and error analysis: generators and their committed outputs |
 | `baselines/` | our SPCL-CL-ERC and EmoBERTa reproductions, aligned per utterance |
 | `src/`, `scripts/` | training code and the analysis scripts |
-| `jobs.json` | the full campaign: all 230 runs with each one's exact argv |
+| `jobs.json` | the campaign as shipped: the 46 seed-42 runs with each one's exact argv (the five-seed matrix is 230 — regenerate it with `scripts/build_jobs.py --seeds 42 43 44 45 46`) |
 | `data/` | built prompt files (see `data/README.md`) |
 
 Worked examples live in `qualitative/outputs/wins/` (every case where ProCL is
@@ -38,8 +39,18 @@ printed in full under all four input compositions).
 `qualitative/outputs/wins_seed42_43_44_45_46/` holds the stricter five-seed
 selection the paper's example table uses.
 
+Three appendix tables do not reproduce from these artifacts, and the reason is in
+the paper rather than here: it carries two different number sets for the same
+runs. `AUDIT.md` lays out which is which, and `scripts/verify_paper_tables.py`
+re-checks all 370 values in one command:
+
+```bash
+OMP_NUM_THREADS=1 python scripts/verify_paper_tables.py
+```
+
 The report PDFs are not committed — they only re-render the `.json`/`.txt` beside
-them. Rebuild any of them locally:
+them. (`audit/outputs/consistency_report.pdf` is the one exception: it is tracked
+so the audit can be read without running anything.) Rebuild any of them locally:
 
 ```bash
 python paper_tables/make_paper_tables_pdf.py     # the appendix tables

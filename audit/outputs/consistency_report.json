@@ -1,0 +1,3754 @@
+{
+ "summary": {
+  "T2": {
+   "match": 2
+  },
+  "T3": {
+   "MISMATCH": 13,
+   "match": 1
+  },
+  "T4": {
+   "MISMATCH": 24
+  },
+  "T5": {
+   "match": 8
+  },
+  "T6": {
+   "match": 8
+  },
+  "T7": {
+   "MISMATCH": 35,
+   "match (rounding)": 1
+  },
+  "T8": {
+   "match": 14
+  },
+  "T9": {
+   "match": 18
+  },
+  "T10": {
+   "match": 24,
+   "match (rounding)": 28
+  },
+  "T11": {
+   "match": 28
+  },
+  "T13": {
+   "match": 72
+  },
+  "T16": {
+   "match": 52
+  },
+  "S5.7": {
+   "match": 36
+  },
+  "S5.3": {
+   "match": 2
+  },
+  "F2": {
+   "MISMATCH": 4
+  }
+ },
+ "checks": [
+  {
+   "table": "T2",
+   "row": "IEMOCAP",
+   "column": "test utterances",
+   "paper": 1623,
+   "repo": 1623,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T2",
+   "row": "MELD",
+   "column": "test utterances",
+   "paper": 2610,
+   "repo": 2610,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "reproduced text model",
+   "column": "IEMOCAP Acc.",
+   "paper": 70.55,
+   "repo": 70.24029574861368,
+   "delta": -0.3097042513863215,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "reproduced text model",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.69,
+   "repo": 70.2715218858538,
+   "delta": -0.41847811414619684,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "audio descriptors",
+   "column": "IEMOCAP Acc.",
+   "paper": 72.27,
+   "repo": 71.34935304990758,
+   "delta": -0.9206469500924186,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "audio descriptors",
+   "column": "IEMOCAP W-F1",
+   "paper": 72.19,
+   "repo": 71.4970856183473,
+   "delta": -0.6929143816526988,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "audio descriptors",
+   "column": "MELD Acc.",
+   "paper": 69.27,
+   "repo": 70.0,
+   "delta": 0.730000000000004,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "audio descriptors",
+   "column": "MELD W-F1",
+   "paper": 68.44,
+   "repo": 68.78067532630403,
+   "delta": 0.3406753263040372,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "visual descriptors",
+   "column": "IEMOCAP Acc.",
+   "paper": 72.7,
+   "repo": 70.67159581022797,
+   "delta": -2.028404189772033,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "visual descriptors",
+   "column": "IEMOCAP W-F1",
+   "paper": 72.8,
+   "repo": 70.78866242168604,
+   "delta": -2.011337578313956,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "visual descriptors",
+   "column": "MELD Acc.",
+   "paper": 70.28,
+   "repo": 70.38314176245211,
+   "delta": 0.10314176245211115,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "visual descriptors",
+   "column": "MELD W-F1",
+   "paper": 69.1,
+   "repo": 69.35898291852219,
+   "delta": 0.258982918522193,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "matched Qwen3, CE",
+   "column": "MELD Acc.",
+   "paper": 70.5,
+   "repo": 70.49808429118774,
+   "delta": -0.001915708812262551,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "matched Qwen3, CE",
+   "column": "MELD W-F1",
+   "paper": 69.55,
+   "repo": 69.61145345704224,
+   "delta": 0.061453457042247805,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "matched Qwen3, focal",
+   "column": "MELD Acc.",
+   "paper": 69.96,
+   "repo": 69.46360153256705,
+   "delta": -0.4963984674329396,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T3",
+   "row": "matched Qwen3, focal",
+   "column": "MELD W-F1",
+   "paper": 68.99,
+   "repo": 68.48384823408489,
+   "delta": -0.5061517659151065,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "target, frozen",
+   "column": "IEMOCAP Acc.",
+   "paper": 54.41,
+   "repo": 53.11152187307455,
+   "delta": -1.2984781269254455,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "target, frozen",
+   "column": "IEMOCAP W-F1",
+   "paper": 53.63,
+   "repo": 52.365342026103555,
+   "delta": -1.2646579738964476,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "target, frozen",
+   "column": "MELD Acc.",
+   "paper": 66.59,
+   "repo": 66.4367816091954,
+   "delta": -0.15321839080459654,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "target, frozen",
+   "column": "MELD W-F1",
+   "paper": 64.41,
+   "repo": 64.29397033299892,
+   "delta": -0.11602966700107231,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context, frozen",
+   "column": "IEMOCAP Acc.",
+   "paper": 66.61,
+   "repo": 67.4060382008626,
+   "delta": 0.796038200862597,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context, frozen",
+   "column": "IEMOCAP W-F1",
+   "paper": 65.54,
+   "repo": 66.49687910464455,
+   "delta": 0.9568791046445426,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context, frozen",
+   "column": "MELD Acc.",
+   "paper": 66.17,
+   "repo": 66.3984674329502,
+   "delta": 0.22846743295019678,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context, frozen",
+   "column": "MELD W-F1",
+   "paper": 64.34,
+   "repo": 64.71072007424043,
+   "delta": 0.37072007424042397,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + V, frozen",
+   "column": "IEMOCAP Acc.",
+   "paper": 65.68,
+   "repo": 65.31115218730746,
+   "delta": -0.3688478126925503,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + V, frozen",
+   "column": "IEMOCAP W-F1",
+   "paper": 64.6,
+   "repo": 64.53758927557523,
+   "delta": -0.06241072442476536,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + V, frozen",
+   "column": "MELD Acc.",
+   "paper": 65.59,
+   "repo": 65.13409961685824,
+   "delta": -0.45590038314176695,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + V, frozen",
+   "column": "MELD W-F1",
+   "paper": 63.99,
+   "repo": 63.398050075610925,
+   "delta": -0.5919499243890769,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, frozen",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.22,
+   "repo": 67.34442390634628,
+   "delta": 0.12442390634627998,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, frozen",
+   "column": "IEMOCAP W-F1",
+   "paper": 66.74,
+   "repo": 67.0168804887244,
+   "delta": 0.27688048872440163,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, frozen",
+   "column": "MELD Acc.",
+   "paper": 65.13,
+   "repo": 64.25287356321839,
+   "delta": -0.8771264367816087,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, frozen",
+   "column": "MELD W-F1",
+   "paper": 63.57,
+   "repo": 62.375570003956085,
+   "delta": -1.1944299960439153,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A/V, frozen",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.34,
+   "repo": 67.96056685150955,
+   "delta": 0.620566851509551,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A/V, frozen",
+   "column": "IEMOCAP W-F1",
+   "paper": 66.73,
+   "repo": 67.62708190343696,
+   "delta": 0.8970819034369555,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A/V, frozen",
+   "column": "MELD Acc.",
+   "paper": 64.79,
+   "repo": 63.86973180076628,
+   "delta": -0.9202681992337247,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A/V, frozen",
+   "column": "MELD W-F1",
+   "paper": 63.23,
+   "repo": 62.151930837894476,
+   "delta": -1.0780691621055212,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, adapted+proto",
+   "column": "IEMOCAP Acc.",
+   "paper": 70.98,
+   "repo": 69.99383857054838,
+   "delta": -0.9861614294516272,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, adapted+proto",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.85,
+   "repo": 69.94171123068956,
+   "delta": -0.9082887693104311,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, adapted+proto",
+   "column": "MELD Acc.",
+   "paper": 65.1,
+   "repo": 62.337164750957854,
+   "delta": -2.7628352490421406,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T4",
+   "row": "context + A, adapted+proto",
+   "column": "MELD W-F1",
+   "paper": 65.87,
+   "repo": 63.98635696634896,
+   "delta": -1.8836430336510475,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "ProCL, context + audio",
+   "column": "IEMOCAP W-F1",
+   "paper": 69.94,
+   "repo": 69.94171123068956,
+   "delta": 0.0017112306895654683,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "ProCL, context + audio",
+   "column": "MELD W-F1",
+   "paper": 63.99,
+   "repo": 63.98635696634896,
+   "delta": -0.0036430336510449024,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "ProCL, context + A/V",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.14,
+   "repo": 70.13579447333781,
+   "delta": -0.0042055266621900955,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "ProCL, context + A/V",
+   "column": "MELD W-F1",
+   "paper": 64.58,
+   "repo": 64.58207627030663,
+   "delta": 0.002076270306631045,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "Generative + audio",
+   "column": "IEMOCAP W-F1",
+   "paper": 71.5,
+   "repo": 71.4970856183473,
+   "delta": -0.0029143816527010813,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "Generative + audio",
+   "column": "MELD W-F1",
+   "paper": 68.78,
+   "repo": 68.78067532630403,
+   "delta": 0.0006753263040337742,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "Generative + A/V",
+   "column": "IEMOCAP W-F1",
+   "paper": 69.57,
+   "repo": 69.56877024768872,
+   "delta": -0.0012297523112749786,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T5",
+   "row": "Generative + A/V",
+   "column": "MELD W-F1",
+   "paper": 68.99,
+   "repo": 68.98898993217156,
+   "delta": -0.0010100678284317155,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "IEMOCAP reduced",
+   "column": "ProCL W-F1",
+   "paper": 70.45,
+   "repo": 70.44757251820951,
+   "delta": -0.002427481790491015,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "IEMOCAP full",
+   "column": "ProCL W-F1",
+   "paper": 69.78,
+   "repo": 69.78012922818128,
+   "delta": 0.00012922818127947266,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "IEMOCAP reduced",
+   "column": "Generative W-F1",
+   "paper": 67.31,
+   "repo": 67.31472213525976,
+   "delta": 0.004722135259754623,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "IEMOCAP full",
+   "column": "Generative W-F1",
+   "paper": 69.57,
+   "repo": 69.56877024768872,
+   "delta": -0.0012297523112749786,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "MELD reduced",
+   "column": "ProCL W-F1",
+   "paper": 64.95,
+   "repo": 64.95102235594109,
+   "delta": 0.0010223559410889038,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "MELD full",
+   "column": "ProCL W-F1",
+   "paper": 65.15,
+   "repo": 65.15394053019178,
+   "delta": 0.003940530191769653,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "MELD reduced",
+   "column": "Generative W-F1",
+   "paper": 68.29,
+   "repo": 68.29394488930308,
+   "delta": 0.003944889303070909,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T6",
+   "row": "MELD full",
+   "column": "Generative W-F1",
+   "paper": 68.99,
+   "repo": 68.98898993217156,
+   "delta": -0.0010100678284317155,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "head only",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.34,
+   "repo": 67.96056685150955,
+   "delta": 0.620566851509551,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "head only",
+   "column": "IEMOCAP W-F1",
+   "paper": 66.73,
+   "repo": 67.62708190343696,
+   "delta": 0.8970819034369555,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "head only",
+   "column": "MELD Acc.",
+   "paper": 64.79,
+   "repo": 63.86973180076628,
+   "delta": -0.9202681992337247,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "head only",
+   "column": "MELD W-F1",
+   "paper": 63.23,
+   "repo": 62.151930837894476,
+   "delta": -1.0780691621055212,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ prototypes",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.47,
+   "repo": 66.35859519408503,
+   "delta": -1.1114048059149724,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ prototypes",
+   "column": "IEMOCAP W-F1",
+   "paper": 67.5,
+   "repo": 66.23641646806084,
+   "delta": -1.2635835319391617,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ prototypes",
+   "column": "MELD Acc.",
+   "paper": 63.1,
+   "repo": 62.1455938697318,
+   "delta": -0.9544061302682039,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ prototypes",
+   "column": "MELD W-F1",
+   "paper": 61.32,
+   "repo": 60.65733951850552,
+   "delta": -0.662660481494477,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.47,
+   "repo": 67.52926678989526,
+   "delta": 0.05926678989526124,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation",
+   "column": "IEMOCAP W-F1",
+   "paper": 67.74,
+   "repo": 67.86865647313462,
+   "delta": 0.12865647313462603,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation",
+   "column": "MELD Acc.",
+   "paper": 61.65,
+   "repo": 58.88888888888889,
+   "delta": -2.7611111111111057,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation",
+   "column": "MELD W-F1",
+   "paper": 63.03,
+   "repo": 61.1889874860846,
+   "delta": -1.8410125139154019,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation + prototypes",
+   "column": "IEMOCAP Acc.",
+   "paper": 70.55,
+   "repo": 70.36352433764634,
+   "delta": -0.18647566235365787,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation + prototypes",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.57,
+   "repo": 70.13579447333781,
+   "delta": -0.4342055266621827,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation + prototypes",
+   "column": "MELD Acc.",
+   "paper": 61.26,
+   "repo": 63.48659003831417,
+   "delta": 2.2265900383141712,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "+ adaptation + prototypes",
+   "column": "MELD W-F1",
+   "paper": 63.03,
+   "repo": 64.58207627030663,
+   "delta": 1.5520762703066282,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "target only",
+   "column": "IEMOCAP Acc.",
+   "paper": 55.45,
+   "repo": 54.40542205791744,
+   "delta": -1.0445779420825616,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "target only",
+   "column": "IEMOCAP W-F1",
+   "paper": 55.67,
+   "repo": 54.325191002989,
+   "delta": -1.3448089970110004,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "target only",
+   "column": "MELD Acc.",
+   "paper": 58.16,
+   "repo": 60.53639846743295,
+   "delta": 2.3763984674329564,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "target only",
+   "column": "MELD W-F1",
+   "paper": 60.4,
+   "repo": 62.19783874510545,
+   "delta": 1.7978387451054516,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context",
+   "column": "IEMOCAP Acc.",
+   "paper": 68.95,
+   "repo": 67.96056685150955,
+   "delta": -0.9894331484904484,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context",
+   "column": "IEMOCAP W-F1",
+   "paper": 68.94,
+   "repo": 67.53354507736123,
+   "delta": -1.4064549226387726,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context",
+   "column": "MELD Acc.",
+   "paper": 62.41,
+   "repo": 63.48659003831417,
+   "delta": 1.0765900383141727,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context",
+   "column": "MELD W-F1",
+   "paper": 64.0,
+   "repo": 64.86164441969414,
+   "delta": 0.8616444196941444,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + visual",
+   "column": "IEMOCAP Acc.",
+   "paper": 67.96,
+   "repo": 69.87060998151571,
+   "delta": 1.9106099815157194,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + visual",
+   "column": "IEMOCAP W-F1",
+   "paper": 67.8,
+   "repo": 70.01626975176933,
+   "delta": 2.2162697517693317,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + visual",
+   "column": "MELD Acc.",
+   "paper": 62.34,
+   "repo": 62.720306513409966,
+   "delta": 0.3803065134099626,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + visual",
+   "column": "MELD W-F1",
+   "paper": 64.19,
+   "repo": 64.37724640799854,
+   "delta": 0.18724640799854342,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio",
+   "column": "IEMOCAP Acc.",
+   "paper": 70.98,
+   "repo": 69.99383857054838,
+   "delta": -0.9861614294516272,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.85,
+   "repo": 69.94171123068956,
+   "delta": -0.9082887693104311,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio",
+   "column": "MELD Acc.",
+   "paper": 65.1,
+   "repo": 62.337164750957854,
+   "delta": -2.7628352490421406,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio",
+   "column": "MELD W-F1",
+   "paper": 65.87,
+   "repo": 63.98635696634896,
+   "delta": -1.8836430336510475,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio + visual",
+   "column": "IEMOCAP Acc.",
+   "paper": 70.55,
+   "repo": 70.36352433764634,
+   "delta": -0.18647566235365787,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio + visual",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.57,
+   "repo": 70.13579447333781,
+   "delta": -0.4342055266621827,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio + visual",
+   "column": "MELD Acc.",
+   "paper": 61.26,
+   "repo": 63.48659003831417,
+   "delta": 2.2265900383141712,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T7",
+   "row": "context + audio + visual",
+   "column": "MELD W-F1",
+   "paper": 63.03,
+   "repo": 64.58207627030663,
+   "delta": 1.5520762703066282,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "adaptation vs head only",
+   "column": "IEMOCAP dW-F1",
+   "paper": 0.24,
+   "repo": 0.24157456969766145,
+   "delta": 0.0015745696976614543,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "adaptation vs head only",
+   "column": "MELD dW-F1",
+   "paper": -0.96,
+   "repo": -0.9629433518098764,
+   "delta": -0.002943351809876482,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "prototypes vs head only",
+   "column": "IEMOCAP dW-F1",
+   "paper": -1.39,
+   "repo": -1.3906654353761212,
+   "delta": -0.0006654353761212928,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "prototypes vs head only",
+   "column": "MELD dW-F1",
+   "paper": -1.49,
+   "repo": -1.4945913193889524,
+   "delta": -0.004591319388952408,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "adapt + proto vs head only",
+   "column": "IEMOCAP dW-F1",
+   "paper": 2.51,
+   "repo": 2.508712569900851,
+   "delta": -0.0012874300991487786,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "adapt + proto vs head only",
+   "column": "MELD dW-F1",
+   "paper": 2.43,
+   "repo": 2.4301454324121536,
+   "delta": 0.0001454324121534789,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context vs target only",
+   "column": "IEMOCAP dW-F1",
+   "paper": 13.21,
+   "repo": 13.208354074372224,
+   "delta": -0.0016459256277769896,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context vs target only",
+   "column": "MELD dW-F1",
+   "paper": 2.66,
+   "repo": 2.663805674588694,
+   "delta": 0.0038056745886940746,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + audio vs context",
+   "column": "IEMOCAP dW-F1",
+   "paper": 2.41,
+   "repo": 2.408166153328338,
+   "delta": -0.0018338466716620871,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + audio vs context",
+   "column": "MELD dW-F1",
+   "paper": -0.88,
+   "repo": -0.8752874533451873,
+   "delta": 0.004712546654812688,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + visual vs context",
+   "column": "IEMOCAP dW-F1",
+   "paper": 2.48,
+   "repo": 2.4827246744081037,
+   "delta": 0.0027246744081037555,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + visual vs context",
+   "column": "MELD dW-F1",
+   "paper": -0.48,
+   "repo": -0.48439801169560326,
+   "delta": -0.004398011695603277,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + audio vs context + A/V",
+   "column": "IEMOCAP dW-F1",
+   "paper": -0.19,
+   "repo": -0.19408324264824728,
+   "delta": -0.004083242648247276,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T8",
+   "row": "context + audio vs context + A/V",
+   "column": "MELD dW-F1",
+   "paper": -0.6,
+   "repo": -0.5957193039576723,
+   "delta": 0.004280696042327725,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "full ProCL",
+   "column": "Acc.",
+   "paper": 70.36,
+   "repo": 70.36352433764634,
+   "delta": 0.003524337646339859,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "full ProCL",
+   "column": "W-F1",
+   "paper": 70.14,
+   "repo": 70.13579447333781,
+   "delta": -0.0042055266621900955,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "full ProCL",
+   "column": "Macro-F1",
+   "paper": 69.1,
+   "repo": 69.1022728601737,
+   "delta": 0.0022728601737043164,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- supcon loss",
+   "column": "Acc.",
+   "paper": 72.15,
+   "repo": 72.15033887861983,
+   "delta": 0.0003388786198286198,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- supcon loss",
+   "column": "W-F1",
+   "paper": 72.2,
+   "repo": 72.19840424253599,
+   "delta": -0.001595757464016856,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- supcon loss",
+   "column": "Macro-F1",
+   "paper": 71.13,
+   "repo": 71.12800660589862,
+   "delta": -0.0019933941013761114,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- memory bank",
+   "column": "Acc.",
+   "paper": 66.91,
+   "repo": 66.91312384473198,
+   "delta": 0.0031238447319879015,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- memory bank",
+   "column": "W-F1",
+   "paper": 66.55,
+   "repo": 66.54884280367762,
+   "delta": -0.0011571963223815374,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- memory bank",
+   "column": "Macro-F1",
+   "paper": 65.75,
+   "repo": 65.75133511567655,
+   "delta": 0.0013351156765537553,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- prototype loss",
+   "column": "Acc.",
+   "paper": 70.61,
+   "repo": 70.60998151571165,
+   "delta": -1.8484288347053734e-05,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- prototype loss",
+   "column": "W-F1",
+   "paper": 70.35,
+   "repo": 70.34672997969975,
+   "delta": -0.0032700203002491435,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- prototype loss",
+   "column": "Macro-F1",
+   "paper": 69.01,
+   "repo": 69.00875614369649,
+   "delta": -0.001243856303517532,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (clf only)",
+   "column": "Acc.",
+   "paper": 66.85,
+   "repo": 66.85150955021565,
+   "delta": 0.0015095502156583507,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (clf only)",
+   "column": "W-F1",
+   "paper": 67.19,
+   "repo": 67.19375709348695,
+   "delta": 0.003757093486953522,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (clf only)",
+   "column": "Macro-F1",
+   "paper": 66.47,
+   "repo": 66.47324622905177,
+   "delta": 0.0032462290517685233,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (proto only)",
+   "column": "Acc.",
+   "paper": 67.1,
+   "repo": 67.09796672828097,
+   "delta": -0.002033271719028562,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (proto only)",
+   "column": "W-F1",
+   "paper": 67.26,
+   "repo": 67.25702502991551,
+   "delta": -0.0029749700844945437,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T9",
+   "row": "- fusion (proto only)",
+   "column": "Macro-F1",
+   "paper": 66.36,
+   "repo": 66.36175992585413,
+   "delta": 0.0017599258541309837,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/happy",
+   "column": "n",
+   "paper": 144,
+   "repo": 144,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/happy",
+   "column": "F1",
+   "paper": 52.2,
+   "repo": 52.23367697594502,
+   "delta": 0.033676975945020615,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/happy",
+   "column": "Prec.",
+   "paper": 51.7,
+   "repo": 51.70068027210885,
+   "delta": 0.0006802721088448038,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/happy",
+   "column": "Rec.",
+   "paper": 52.8,
+   "repo": 52.77777777777778,
+   "delta": -0.02222222222221859,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/sad",
+   "column": "n",
+   "paper": 245,
+   "repo": 245,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/sad",
+   "column": "F1",
+   "paper": 82.4,
+   "repo": 82.44274809160305,
+   "delta": 0.04274809160304471,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/sad",
+   "column": "Prec.",
+   "paper": 77.4,
+   "repo": 77.41935483870968,
+   "delta": 0.019354838709674027,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/sad",
+   "column": "Rec.",
+   "paper": 88.2,
+   "repo": 88.16326530612245,
+   "delta": -0.03673469387754835,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/neutral",
+   "column": "n",
+   "paper": 384,
+   "repo": 384,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/neutral",
+   "column": "F1",
+   "paper": 70.6,
+   "repo": 70.61923583662714,
+   "delta": 0.01923583662714634,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/neutral",
+   "column": "Prec.",
+   "paper": 71.5,
+   "repo": 71.46666666666667,
+   "delta": -0.03333333333333144,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/neutral",
+   "column": "Rec.",
+   "paper": 69.8,
+   "repo": 69.79166666666666,
+   "delta": -0.008333333333339965,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/angry",
+   "column": "n",
+   "paper": 170,
+   "repo": 170,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/angry",
+   "column": "F1",
+   "paper": 68.6,
+   "repo": 68.5851318944844,
+   "delta": -0.014868105515589036,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/angry",
+   "column": "Prec.",
+   "paper": 57.9,
+   "repo": 57.89473684210527,
+   "delta": -0.005263157894731307,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/angry",
+   "column": "Rec.",
+   "paper": 84.1,
+   "repo": 84.11764705882354,
+   "delta": 0.017647058823541784,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/excited",
+   "column": "n",
+   "paper": 299,
+   "repo": 299,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/excited",
+   "column": "F1",
+   "paper": 76.7,
+   "repo": 76.66098807495742,
+   "delta": -0.03901192504258688,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/excited",
+   "column": "Prec.",
+   "paper": 78.1,
+   "repo": 78.125,
+   "delta": 0.025000000000005684,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/excited",
+   "column": "Rec.",
+   "paper": 75.3,
+   "repo": 75.25083612040135,
+   "delta": -0.04916387959865176,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/frustrated",
+   "column": "n",
+   "paper": 381,
+   "repo": 381,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/frustrated",
+   "column": "F1",
+   "paper": 64.1,
+   "repo": 64.07185628742515,
+   "delta": -0.02814371257484538,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/frustrated",
+   "column": "Prec.",
+   "paper": 74.6,
+   "repo": 74.56445993031359,
+   "delta": -0.03554006968640522,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "iemocap/frustrated",
+   "column": "Rec.",
+   "paper": 56.2,
+   "repo": 56.16797900262467,
+   "delta": -0.03202099737533359,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/neutral",
+   "column": "n",
+   "paper": 1256,
+   "repo": 1256,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/neutral",
+   "column": "F1",
+   "paper": 76.3,
+   "repo": 76.33390705679862,
+   "delta": 0.03390705679862549,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/neutral",
+   "column": "Prec.",
+   "paper": 83.1,
+   "repo": 83.05243445692884,
+   "delta": -0.047565543071158345,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/neutral",
+   "column": "Rec.",
+   "paper": 70.6,
+   "repo": 70.62101910828027,
+   "delta": 0.02101910828027087,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/surprise",
+   "column": "n",
+   "paper": 281,
+   "repo": 281,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/surprise",
+   "column": "F1",
+   "paper": 59.0,
+   "repo": 58.995137763371154,
+   "delta": -0.004862236628845551,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/surprise",
+   "column": "Prec.",
+   "paper": 54.2,
+   "repo": 54.166666666666664,
+   "delta": -0.033333333333338544,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/surprise",
+   "column": "Rec.",
+   "paper": 64.8,
+   "repo": 64.76868327402136,
+   "delta": -0.0313167259786411,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/fear",
+   "column": "n",
+   "paper": 50,
+   "repo": 50,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/fear",
+   "column": "F1",
+   "paper": 16.9,
+   "repo": 16.94915254237288,
+   "delta": 0.04915254237288025,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/fear",
+   "column": "Prec.",
+   "paper": 14.7,
+   "repo": 14.705882352941178,
+   "delta": 0.005882352941178226,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/fear",
+   "column": "Rec.",
+   "paper": 20.0,
+   "repo": 20.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/sadness",
+   "column": "n",
+   "paper": 208,
+   "repo": 208,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/sadness",
+   "column": "F1",
+   "paper": 44.9,
+   "repo": 44.921875,
+   "delta": 0.02187500000000142,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/sadness",
+   "column": "Prec.",
+   "paper": 37.8,
+   "repo": 37.82894736842105,
+   "delta": 0.028947368421050612,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/sadness",
+   "column": "Rec.",
+   "paper": 55.3,
+   "repo": 55.28846153846154,
+   "delta": -0.011538461538457057,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/joy",
+   "column": "n",
+   "paper": 402,
+   "repo": 402,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/joy",
+   "column": "F1",
+   "paper": 64.2,
+   "repo": 64.20047732696898,
+   "delta": 0.00047732696897639926,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/joy",
+   "column": "Prec.",
+   "paper": 61.7,
+   "repo": 61.69724770642202,
+   "delta": -0.002752293577984233,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/joy",
+   "column": "Rec.",
+   "paper": 66.9,
+   "repo": 66.91542288557214,
+   "delta": 0.01542288557213567,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/disgust",
+   "column": "n",
+   "paper": 68,
+   "repo": 68,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/disgust",
+   "column": "F1",
+   "paper": 32.1,
+   "repo": 32.142857142857146,
+   "delta": 0.04285714285714448,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/disgust",
+   "column": "Prec.",
+   "paper": 27.0,
+   "repo": 27.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/disgust",
+   "column": "Rec.",
+   "paper": 39.7,
+   "repo": 39.705882352941174,
+   "delta": 0.005882352941171121,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/anger",
+   "column": "n",
+   "paper": 345,
+   "repo": 345,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/anger",
+   "column": "F1",
+   "paper": 51.9,
+   "repo": 51.94401244167963,
+   "delta": 0.044012441679633696,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/anger",
+   "column": "Prec.",
+   "paper": 56.0,
+   "repo": 56.04026845637584,
+   "delta": 0.04026845637584131,
+   "verdict": "match (rounding)",
+   "error": null
+  },
+  {
+   "table": "T10",
+   "row": "meld/anger",
+   "column": "Rec.",
+   "paper": 48.4,
+   "repo": 48.40579710144928,
+   "delta": 0.005797101449282138,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, text only",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.27,
+   "repo": 70.2715218858538,
+   "delta": 0.0015218858538048607,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, text only",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 69.63,
+   "repo": 69.6295135884368,
+   "delta": -0.0004864115632017274,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, text only",
+   "column": "MELD W-F1",
+   "paper": 69.61,
+   "repo": 69.61145345704224,
+   "delta": 0.0014534570422455317,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, text only",
+   "column": "MELD Macro-F1",
+   "paper": 55.12,
+   "repo": 55.12380974160212,
+   "delta": 0.0038097416021258823,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, audio",
+   "column": "IEMOCAP W-F1",
+   "paper": 71.5,
+   "repo": 71.4970856183473,
+   "delta": -0.0029143816527010813,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, audio",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 70.89,
+   "repo": 70.89088289563206,
+   "delta": 0.0008828956320598991,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, audio",
+   "column": "MELD W-F1",
+   "paper": 68.78,
+   "repo": 68.78067532630403,
+   "delta": 0.0006753263040337742,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, audio",
+   "column": "MELD Macro-F1",
+   "paper": 54.72,
+   "repo": 54.71779213906201,
+   "delta": -0.0022078609379860836,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, visual",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.79,
+   "repo": 70.78866242168604,
+   "delta": -0.001337578313965082,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, visual",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 70.07,
+   "repo": 70.07229264445503,
+   "delta": 0.0022926444550392944,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, visual",
+   "column": "MELD W-F1",
+   "paper": 69.36,
+   "repo": 69.35898291852219,
+   "delta": -0.0010170814778120985,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, visual",
+   "column": "MELD Macro-F1",
+   "paper": 55.42,
+   "repo": 55.416298510847575,
+   "delta": -0.003701489152426518,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, A/V",
+   "column": "IEMOCAP W-F1",
+   "paper": 69.57,
+   "repo": 69.56877024768872,
+   "delta": -0.0012297523112749786,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, A/V",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 69.13,
+   "repo": 69.12684926258554,
+   "delta": -0.003150737414458149,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, A/V",
+   "column": "MELD W-F1",
+   "paper": 68.99,
+   "repo": 68.98898993217156,
+   "delta": -0.0010100678284317155,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "generative, A/V",
+   "column": "MELD Macro-F1",
+   "paper": 54.11,
+   "repo": 54.113931792911984,
+   "delta": 0.003931792911984644,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL head only, ctx+A/V",
+   "column": "IEMOCAP W-F1",
+   "paper": 67.63,
+   "repo": 67.62708190343696,
+   "delta": -0.002918096563035988,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL head only, ctx+A/V",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 65.87,
+   "repo": 65.86610935864073,
+   "delta": -0.0038906413592769695,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL head only, ctx+A/V",
+   "column": "MELD W-F1",
+   "paper": 62.15,
+   "repo": 62.151930837894476,
+   "delta": 0.001930837894477122,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL head only, ctx+A/V",
+   "column": "MELD Macro-F1",
+   "paper": 47.0,
+   "repo": 46.99749724749008,
+   "delta": -0.0025027525099190484,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A",
+   "column": "IEMOCAP W-F1",
+   "paper": 69.94,
+   "repo": 69.94171123068956,
+   "delta": 0.0017112306895654683,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 68.81,
+   "repo": 68.81443786749483,
+   "delta": 0.004437867494829106,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A",
+   "column": "MELD W-F1",
+   "paper": 63.99,
+   "repo": 63.98635696634896,
+   "delta": -0.0036430336510449024,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A",
+   "column": "MELD Macro-F1",
+   "paper": 50.93,
+   "repo": 50.93333903154026,
+   "delta": 0.0033390315402570536,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A/V",
+   "column": "IEMOCAP W-F1",
+   "paper": 70.14,
+   "repo": 70.13579447333781,
+   "delta": -0.0042055266621900955,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A/V",
+   "column": "IEMOCAP Macro-F1",
+   "paper": 69.1,
+   "repo": 69.1022728601737,
+   "delta": 0.0022728601737043164,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A/V",
+   "column": "MELD W-F1",
+   "paper": 64.58,
+   "repo": 64.58207627030663,
+   "delta": 0.002076270306631045,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T11",
+   "row": "ProCL ad+proto, ctx+A/V",
+   "column": "MELD Macro-F1",
+   "paper": 49.36,
+   "repo": 49.355345610578354,
+   "delta": -0.004654389421645533,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/all comparable utterances",
+   "column": "n",
+   "paper": 1617,
+   "repo": 1617,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/all comparable utterances",
+   "column": "ProCL acc",
+   "paper": 70.3,
+   "repo": 70.3,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/all comparable utterances",
+   "column": "dGen",
+   "paper": 0.8,
+   "repo": 0.8,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/all comparable utterances",
+   "column": "dSPCL",
+   "paper": 3.65,
+   "repo": 3.65,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/confusable intensity pair",
+   "column": "n",
+   "paper": 1233,
+   "repo": 1233,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/confusable intensity pair",
+   "column": "ProCL acc",
+   "paper": 70.5,
+   "repo": 70.5,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/confusable intensity pair",
+   "column": "dGen",
+   "paper": 4.62,
+   "repo": 4.62,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/confusable intensity pair",
+   "column": "dSPCL",
+   "paper": 5.43,
+   "repo": 5.43,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/affect-incongruent (sarcasm-like)",
+   "column": "n",
+   "paper": 85,
+   "repo": 85,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/affect-incongruent (sarcasm-like)",
+   "column": "ProCL acc",
+   "paper": 67.1,
+   "repo": 67.1,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/affect-incongruent (sarcasm-like)",
+   "column": "dGen",
+   "paper": 7.06,
+   "repo": 7.06,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/affect-incongruent (sarcasm-like)",
+   "column": "dSPCL",
+   "paper": 4.71,
+   "repo": 4.71,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional continuation",
+   "column": "n",
+   "paper": 905,
+   "repo": 905,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional continuation",
+   "column": "ProCL acc",
+   "paper": 78.3,
+   "repo": 78.3,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional continuation",
+   "column": "dGen",
+   "paper": 3.76,
+   "repo": 3.76,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional continuation",
+   "column": "dSPCL",
+   "paper": 7.4,
+   "repo": 7.4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional shift",
+   "column": "n",
+   "paper": 681,
+   "repo": 681,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional shift",
+   "column": "ProCL acc",
+   "paper": 59.8,
+   "repo": 59.8,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional shift",
+   "column": "dGen",
+   "paper": -2.79,
+   "repo": -2.79,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/emotional shift",
+   "column": "dSPCL",
+   "paper": -1.47,
+   "repo": -1.47,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/short generic turn",
+   "column": "n",
+   "paper": 330,
+   "repo": 330,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/short generic turn",
+   "column": "ProCL acc",
+   "paper": 72.1,
+   "repo": 72.1,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/short generic turn",
+   "column": "dGen",
+   "paper": -2.12,
+   "repo": -2.12,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/short generic turn",
+   "column": "dSPCL",
+   "paper": 5.45,
+   "repo": 5.45,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/long turn",
+   "column": "n",
+   "paper": 203,
+   "repo": 203,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/long turn",
+   "column": "ProCL acc",
+   "paper": 73.4,
+   "repo": 73.4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/long turn",
+   "column": "dGen",
+   "paper": 0.99,
+   "repo": 0.99,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/long turn",
+   "column": "dSPCL",
+   "paper": 5.42,
+   "repo": 5.42,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/rare class",
+   "column": "n",
+   "paper": 142,
+   "repo": 142,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/rare class",
+   "column": "ProCL acc",
+   "paper": 52.8,
+   "repo": 52.8,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/rare class",
+   "column": "dGen",
+   "paper": -5.63,
+   "repo": -5.63,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/rare class",
+   "column": "dSPCL",
+   "paper": -0.7,
+   "repo": -0.7,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/neutral gold",
+   "column": "n",
+   "paper": 384,
+   "repo": 384,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/neutral gold",
+   "column": "ProCL acc",
+   "paper": 69.8,
+   "repo": 69.8,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/neutral gold",
+   "column": "dGen",
+   "paper": -11.46,
+   "repo": -11.46,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "IEMOCAP/neutral gold",
+   "column": "dSPCL",
+   "paper": -2.08,
+   "repo": -2.08,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/all comparable utterances",
+   "column": "n",
+   "paper": 2601,
+   "repo": 2601,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/all comparable utterances",
+   "column": "ProCL acc",
+   "paper": 63.5,
+   "repo": 63.5,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/all comparable utterances",
+   "column": "dGen",
+   "paper": -6.61,
+   "repo": -6.61,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/all comparable utterances",
+   "column": "dSPCL",
+   "paper": -0.54,
+   "repo": -0.54,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/confusable intensity pair",
+   "column": "n",
+   "paper": 1349,
+   "repo": 1349,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/confusable intensity pair",
+   "column": "ProCL acc",
+   "paper": 56.9,
+   "repo": 56.9,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/confusable intensity pair",
+   "column": "dGen",
+   "paper": 1.78,
+   "repo": 1.78,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/confusable intensity pair",
+   "column": "dSPCL",
+   "paper": 1.33,
+   "repo": 1.33,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/affect-incongruent (sarcasm-like)",
+   "column": "n",
+   "paper": 54,
+   "repo": 54,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/affect-incongruent (sarcasm-like)",
+   "column": "ProCL acc",
+   "paper": 48.1,
+   "repo": 48.1,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/affect-incongruent (sarcasm-like)",
+   "column": "dGen",
+   "paper": 7.41,
+   "repo": 7.41,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/affect-incongruent (sarcasm-like)",
+   "column": "dSPCL",
+   "paper": 3.7,
+   "repo": 3.7,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional continuation",
+   "column": "n",
+   "paper": 973,
+   "repo": 973,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional continuation",
+   "column": "ProCL acc",
+   "paper": 69.3,
+   "repo": 69.3,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional continuation",
+   "column": "dGen",
+   "paper": -8.94,
+   "repo": -8.94,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional continuation",
+   "column": "dSPCL",
+   "paper": -3.08,
+   "repo": -3.08,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional shift",
+   "column": "n",
+   "paper": 1348,
+   "repo": 1348,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional shift",
+   "column": "ProCL acc",
+   "paper": 58.2,
+   "repo": 58.2,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional shift",
+   "column": "dGen",
+   "paper": -5.34,
+   "repo": -5.34,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/emotional shift",
+   "column": "dSPCL",
+   "paper": 0.67,
+   "repo": 0.67,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/short generic turn",
+   "column": "n",
+   "paper": 715,
+   "repo": 715,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/short generic turn",
+   "column": "ProCL acc",
+   "paper": 72.7,
+   "repo": 72.7,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/short generic turn",
+   "column": "dGen",
+   "paper": -2.66,
+   "repo": -2.66,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/short generic turn",
+   "column": "dSPCL",
+   "paper": 3.22,
+   "repo": 3.22,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/long turn",
+   "column": "n",
+   "paper": 38,
+   "repo": 38,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/long turn",
+   "column": "ProCL acc",
+   "paper": 44.7,
+   "repo": 44.7,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/long turn",
+   "column": "dGen",
+   "paper": -18.42,
+   "repo": -18.42,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/long turn",
+   "column": "dSPCL",
+   "paper": -5.26,
+   "repo": -5.26,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/rare class",
+   "column": "n",
+   "paper": 116,
+   "repo": 116,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/rare class",
+   "column": "ProCL acc",
+   "paper": 31.0,
+   "repo": 31.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/rare class",
+   "column": "dGen",
+   "paper": 3.45,
+   "repo": 3.45,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/rare class",
+   "column": "dSPCL",
+   "paper": 1.72,
+   "repo": 1.72,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/neutral gold",
+   "column": "n",
+   "paper": 1252,
+   "repo": 1252,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/neutral gold",
+   "column": "ProCL acc",
+   "paper": 70.5,
+   "repo": 70.5,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/neutral gold",
+   "column": "dGen",
+   "paper": -15.65,
+   "repo": -15.65,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T13",
+   "row": "MELD/neutral gold",
+   "column": "dSPCL",
+   "paper": -2.56,
+   "repo": -2.56,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/frustrated",
+   "column": "n",
+   "paper": 381,
+   "repo": 381,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/frustrated",
+   "column": "+A",
+   "paper": 29,
+   "repo": 29,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/frustrated",
+   "column": "+V",
+   "paper": 53,
+   "repo": 53,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/frustrated",
+   "column": "+A/V",
+   "paper": 20,
+   "repo": 20,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/excited",
+   "column": "n",
+   "paper": 299,
+   "repo": 299,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/excited",
+   "column": "+A",
+   "paper": 16,
+   "repo": 16,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/excited",
+   "column": "+V",
+   "paper": -2,
+   "repo": -2,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/excited",
+   "column": "+A/V",
+   "paper": 13,
+   "repo": 13,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/angry",
+   "column": "n",
+   "paper": 170,
+   "repo": 170,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/angry",
+   "column": "+A",
+   "paper": 3,
+   "repo": 3,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/angry",
+   "column": "+V",
+   "paper": -6,
+   "repo": -6,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/angry",
+   "column": "+A/V",
+   "paper": 6,
+   "repo": 6,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/happy",
+   "column": "n",
+   "paper": 144,
+   "repo": 144,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/happy",
+   "column": "+A",
+   "paper": 5,
+   "repo": 5,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/happy",
+   "column": "+V",
+   "paper": 19,
+   "repo": 19,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/happy",
+   "column": "+A/V",
+   "paper": 4,
+   "repo": 4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/sad",
+   "column": "n",
+   "paper": 245,
+   "repo": 245,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/sad",
+   "column": "+A",
+   "paper": -10,
+   "repo": -10,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/sad",
+   "column": "+V",
+   "paper": -18,
+   "repo": -18,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/sad",
+   "column": "+A/V",
+   "paper": 0,
+   "repo": 0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/neutral",
+   "column": "n",
+   "paper": 384,
+   "repo": 384,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/neutral",
+   "column": "+A",
+   "paper": -10,
+   "repo": -10,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/neutral",
+   "column": "+V",
+   "paper": -15,
+   "repo": -15,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "IEMOCAP/neutral",
+   "column": "+A/V",
+   "paper": -4,
+   "repo": -4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/neutral",
+   "column": "n",
+   "paper": 1256,
+   "repo": 1256,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/neutral",
+   "column": "+A",
+   "paper": -45,
+   "repo": -45,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/neutral",
+   "column": "+V",
+   "paper": -16,
+   "repo": -16,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/neutral",
+   "column": "+A/V",
+   "paper": 23,
+   "repo": 23,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/joy",
+   "column": "n",
+   "paper": 402,
+   "repo": 402,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/joy",
+   "column": "+A",
+   "paper": 23,
+   "repo": 23,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/joy",
+   "column": "+V",
+   "paper": -17,
+   "repo": -17,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/joy",
+   "column": "+A/V",
+   "paper": 10,
+   "repo": 10,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/sadness",
+   "column": "n",
+   "paper": 208,
+   "repo": 208,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/sadness",
+   "column": "+A",
+   "paper": 6,
+   "repo": 6,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/sadness",
+   "column": "+V",
+   "paper": 2,
+   "repo": 2,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/sadness",
+   "column": "+A/V",
+   "paper": 6,
+   "repo": 6,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/disgust",
+   "column": "n",
+   "paper": 68,
+   "repo": 68,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/disgust",
+   "column": "+A",
+   "paper": 12,
+   "repo": 12,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/disgust",
+   "column": "+V",
+   "paper": 4,
+   "repo": 4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/disgust",
+   "column": "+A/V",
+   "paper": 0,
+   "repo": 0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/fear",
+   "column": "n",
+   "paper": 50,
+   "repo": 50,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/fear",
+   "column": "+A",
+   "paper": 2,
+   "repo": 2,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/fear",
+   "column": "+V",
+   "paper": 0,
+   "repo": 0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/fear",
+   "column": "+A/V",
+   "paper": -6,
+   "repo": -6,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/surprise",
+   "column": "n",
+   "paper": 281,
+   "repo": 281,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/surprise",
+   "column": "+A",
+   "paper": -8,
+   "repo": -8,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/surprise",
+   "column": "+V",
+   "paper": 11,
+   "repo": 11,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/surprise",
+   "column": "+A/V",
+   "paper": -10,
+   "repo": -10,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/anger",
+   "column": "n",
+   "paper": 345,
+   "repo": 345,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/anger",
+   "column": "+A",
+   "paper": -20,
+   "repo": -20,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/anger",
+   "column": "+V",
+   "paper": -4,
+   "repo": -4,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "T16",
+   "row": "MELD/anger",
+   "column": "+A/V",
+   "paper": -23,
+   "repo": -23,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+A",
+   "column": "wins",
+   "paper": 116,
+   "repo": 116,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+A",
+   "column": "losses",
+   "paper": 83,
+   "repo": 83,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+A",
+   "column": "net",
+   "paper": 33,
+   "repo": 33,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+V",
+   "column": "wins",
+   "paper": 114,
+   "repo": 114,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+V",
+   "column": "losses",
+   "paper": 83,
+   "repo": 83,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+V",
+   "column": "net",
+   "paper": 31,
+   "repo": 31,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+AV",
+   "column": "wins",
+   "paper": 120,
+   "repo": 120,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+AV",
+   "column": "losses",
+   "paper": 81,
+   "repo": 81,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+AV",
+   "column": "net",
+   "paper": 39,
+   "repo": 39,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+A",
+   "column": "wins",
+   "paper": 159,
+   "repo": 159,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+A",
+   "column": "losses",
+   "paper": 189,
+   "repo": 189,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+A",
+   "column": "net",
+   "paper": -30,
+   "repo": -30,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+V",
+   "column": "wins",
+   "paper": 165,
+   "repo": 165,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+V",
+   "column": "losses",
+   "paper": 185,
+   "repo": 185,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+V",
+   "column": "net",
+   "paper": -20,
+   "repo": -20,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+AV",
+   "column": "wins",
+   "paper": 210,
+   "repo": 210,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+AV",
+   "column": "losses",
+   "paper": 210,
+   "repo": 210,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+AV",
+   "column": "net",
+   "paper": 0,
+   "repo": 0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.3",
+   "row": "ProCL, AU10/25/26 removed",
+   "column": "W-F1",
+   "paper": 68.94,
+   "repo": 68.93543293574668,
+   "delta": -0.004567064253322428,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.3",
+   "row": "generative, AU10/25/26 removed",
+   "column": "W-F1",
+   "paper": 70.2,
+   "repo": 70.20277762306118,
+   "delta": 0.002777623061177792,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/fusion",
+   "column": "repair",
+   "paper": 29,
+   "repo": 29.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/fusion",
+   "column": "harm",
+   "paper": 29,
+   "repo": 29.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/fusion",
+   "column": "repair",
+   "paper": 101,
+   "repo": 101.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/fusion",
+   "column": "harm",
+   "paper": 96,
+   "repo": 96.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/audio",
+   "column": "sign-test p",
+   "paper": 0.023,
+   "repo": 0.0231,
+   "delta": 9.99999999999994e-05,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/face",
+   "column": "sign-test p",
+   "paper": 0.032,
+   "repo": 0.0323,
+   "delta": 0.00030000000000000165,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/audio+face",
+   "column": "sign-test p",
+   "paper": 0.007,
+   "repo": 0.0072,
+   "delta": 0.00019999999999999966,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/audio",
+   "column": "sign-test p",
+   "paper": 0.12,
+   "repo": 0.1199,
+   "delta": -9.999999999998899e-05,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/face",
+   "column": "sign-test p",
+   "paper": 0.31,
+   "repo": 0.3098,
+   "delta": -0.00019999999999997797,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/audio+face",
+   "column": "sign-test p",
+   "paper": 1.0,
+   "repo": 1.0,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+A",
+   "column": "excited->happy",
+   "paper": 13,
+   "repo": 13,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+A",
+   "column": "frustrated->angry",
+   "paper": 10,
+   "repo": 10,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+V",
+   "column": "neutral->frustrated",
+   "paper": 19,
+   "repo": 19,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "IEMOCAP/+V",
+   "column": "sad->frustrated",
+   "paper": 14,
+   "repo": 14,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+A",
+   "column": "neutral->joy",
+   "paper": 41,
+   "repo": 41,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+A",
+   "column": "neutral->surprise",
+   "paper": 24,
+   "repo": 24,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+V",
+   "column": "neutral->surprise",
+   "paper": 33,
+   "repo": 33,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "S5.7",
+   "row": "MELD/+V",
+   "column": "neutral->joy",
+   "paper": 19,
+   "repo": 19,
+   "delta": 0.0,
+   "verdict": "match",
+   "error": null
+  },
+  {
+   "table": "F2",
+   "row": "iemocap",
+   "column": "frozen silhouette",
+   "paper": 0.023,
+   "repo": 0.025421,
+   "delta": 0.0024209999999999995,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "F2",
+   "row": "iemocap",
+   "column": "adapted silhouette",
+   "paper": 0.0492,
+   "repo": 0.056694,
+   "delta": 0.007494000000000001,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "F2",
+   "row": "meld",
+   "column": "frozen silhouette",
+   "paper": -0.0096,
+   "repo": -0.013429,
+   "delta": -0.003829000000000001,
+   "verdict": "MISMATCH",
+   "error": null
+  },
+  {
+   "table": "F2",
+   "row": "meld",
+   "column": "adapted silhouette",
+   "paper": 0.0468,
+   "repo": 0.034717,
+   "delta": -0.012083000000000003,
+   "verdict": "MISMATCH",
+   "error": null
+  }
+ ]
+}

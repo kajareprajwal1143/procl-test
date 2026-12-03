@@ -1,9 +1,17 @@
 # Paper → artifact map
 
 What was copied into this folder, and which table or analysis each file backs.
-Scope: **Tables 5, 6, 8, 9, 10 and 11** of the submission's full-results appendix,
-plus the **qualitative and error analysis** of §5.6 of the submission. Nothing else
-from the campaign is here.
+
+Scope: the runs behind **Tables 3–16** of the submission's full-results appendix,
+plus the **qualitative and error analysis** of §5.6–§5.7. Of those, **Tables 5, 6,
+8, 9, 10, 11, 12, 13, 14, 15 and 16 reproduce exactly** from this repository
+alone; the runs behind **Tables 3, 4 and 7** are here but yield different numbers
+from the ones printed — see *[Three tables that do not reproduce](#three-tables-that-do-not-reproduce)*
+below, and `AUDIT.md` for the full accounting. Nothing else from the campaign is
+here.
+
+`scripts/verify_paper_tables.py` re-checks all 370 appendix values against these
+artifacts in one command and prints a per-table verdict; 294 reproduce.
 
 The appendix and the main paper number their tables differently. Both numbers are
 given below.
@@ -18,21 +26,46 @@ given below.
 > not shipped, so it cannot be recomputed here. The same applies to the single
 > sentence in §5.6 that begins "Across five seeds".
 
-> **IEMOCAP inputs are withheld.** IEMOCAP is licensed individually by USC SAIL
-> and is not redistributable, so no file carrying its transcripts is published
-> here. All six tables in scope still recompute from this repository alone; the
-> §5.6 analyses ship as committed outputs. See `data/README.md`.
+> **IEMOCAP inputs are withheld — with a known exception.** IEMOCAP is licensed
+> individually by USC SAIL and is not redistributable, so none of its *prompt or
+> dataset* files are published here. Every table that reproduces at all does so
+> from this repository alone, with no licensed input needed, and the §5.6–§5.7
+> analyses ship as committed outputs.
+> See `data/README.md`.
+>
+> **The exception:** six committed analysis outputs quote IEMOCAP utterance text
+> verbatim, because Tables 14 and 15 are tables *of* utterances and cannot be
+> shown without it — `qualitative/outputs/wins/examples.json` (628 unique
+> strings), `results/summary/qualitative_examples.json` (595),
+> `wins_seed42_43_44_45_46/examples.json` (231), `modality_error_analysis.json`
+> (59, and its duplicate under `results/summary/`) and
+> `qualitative/outputs/dialogue_tables.json` (9), plus the matching
+> `EXAMPLES.md`. Earlier revisions of this file and of `data/README.md` stated
+> flatly that no file carries an IEMOCAP transcript; that was wrong, and
+> `AUDIT.md` records it as an open decision for the authors.
 
-| Appendix | Main paper | Subject |
-|---|---|---|
-| Table 5 | Table 3 | Published systems beside our pipelines |
-| Table 6 | Table 4 | Input-swap control |
-| Table 8 | §5.3 text | Exact McNemar tests of the ablation comparisons |
-| Table 9 | Table 6 | Component ablation on IEMOCAP |
-| Table 10 | Table 7 | Per-class F1, precision, recall |
-| Table 11 | §5.4 text | Weighted and macro F1 of the main configurations |
-| Tables 12, 14 | Tables 8, 9 | Qualitative examples (§5.6) |
-| Table 16 | §5.6 text | Channel wins and failures (§5.6) |
+All sixteen appendix tables, mapped to the main submission and to what this
+repository can show for each. Verified row by row against `PAKDD_Final.pdf`.
+
+| Appendix | Main paper | Subject | Reproduces here? |
+|---|---|---|---|
+| Table 1 | — (prose) | Modifications to the inherited PRC-Emo prompt | n/a — not numeric |
+| Table 2 | — (prose) | Dataset statistics | test counts only (train/valid data withheld) |
+| Table 3 | Table 1 | Generative ERC results | **no** — runs present, values differ |
+| Table 4 | Table 2 | ProCL versus discriminative systems | **no** — runs present, values differ |
+| Table 5 | Table 3 | Published systems beside our pipelines | yes, exactly |
+| Table 6 | Table 4 | Input-swap control | yes, exactly |
+| Table 7 | Table 5 | Two-axis ablation over components and inputs | **no** — runs present, values differ |
+| Table 8 | §5.3 text | Exact McNemar tests of the ablation comparisons | yes, exactly |
+| Table 9 | Table 6 | Component ablation on IEMOCAP | yes, exactly |
+| Table 10 | Table 7 | Per-class F1, precision, recall | yes, exactly |
+| Table 11 | §5.4 text | Weighted and macro F1 of the main configurations | yes, exactly |
+| Table 12 | Table 8 | MELD dialogue 1187 under four input compositions | yes — 6/6 utterances |
+| Table 13 | §5.6 text | ProCL accuracy by cohort, vs generation and SPCL | yes, exactly |
+| Table 14 | Table 9 | Five-seed wins, grouped by how the baselines fail | yes — 8/8 examples |
+| Table 15 | §5.6 text | IEMOCAP dialogue Ses05M_script03_1, three systems | yes — 9/9 rows |
+| Table 16 | §5.6 text | Channel wins and failures by gold label | yes, exactly |
+| Fig. 2 | Fig. 2 | Representation geometry (cosine silhouette) | **no** — different runs; see `geometry.json` |
 
 ## Tables
 
@@ -165,15 +198,62 @@ untagged filename the paper cites, and any other seed set writes a tagged one.
 
 ### What was verified
 
-Every command above was run against this repository after the IEMOCAP material
-was withheld and the generative dumps redacted. **68 of the 68 values in Tables
-6, 8, 9 and 11 reproduce exactly as printed** — including Table 9's full ProCL row
-at 70.36 / 70.14 / 69.10 and Table 8's IEMOCAP deltas at +0.24, -1.39, +2.51,
-+13.21, +2.41, +2.48, -0.19 with their MELD counterparts. So do Table 13's cohort
-figures (IEMOCAP n=1617, 70.3, ΔGen +0.80, ΔSPCL +3.65; confusable pairs n=1233,
-+4.62, +5.43), Table 16's per-class channel effects (Frustrated +29 / +53 / +20,
-Excited +16 / -2 / +13) and §5.6's channel counts (116/83, 114/83, 120/81 on
-IEMOCAP; 159/189, 165/185, 210/210 on MELD).
+`scripts/verify_paper_tables.py` recomputes every value our side of the appendix
+prints, from the committed artifacts only, and compares it with the printed
+number. No GPU, no withheld data:
+
+```bash
+OMP_NUM_THREADS=1 $P scripts/verify_paper_tables.py
+```
+
+**370 checks; 294 reproduce** (265 to the printed precision, 29 within one
+rounding step) **and 76 do not.** All 28 ProCL runs are self-certifying:
+accuracy, weighted F1 and macro F1 recompute from their own `predictions` and
+`references` arrays to the stored value for all 28.
+
+Reproducing exactly: Tables 5, 6, 8, 9, 10, 11, 13 and 16 in full — including
+Table 9's ProCL row at 70.36 / 70.14 / 69.10, Table 8's IEMOCAP deltas (+0.24,
+−1.39, +2.51, +13.21, +2.41, +2.48, −0.19) with their MELD counterparts, Table
+13's cohort figures (IEMOCAP n=1617, 70.3, ΔGen +0.80, ΔSPCL +3.65; confusable
+pairs n=1233, +4.62, +5.43) with every significance marker, Table 16's per-class
+channel effects (Frustrated +29 / +53 / +20, Excited +16 / −2 / +13), §5.7's
+channel counts (116/83, 114/83, 120/81 on IEMOCAP; 159/189, 165/185, 210/210 on
+MELD), its sign-test p-values, its fusion repair/harm counts (29/29 and 101/96)
+and its dominant corruptions (excited→happy 13, frustrated→angry 10,
+neutral→frustrated 19, sad→frustrated 14; MELD neutral→joy 41, neutral→surprise
+24, 33 and 19). Also §5.3's articulation-AU figures (ProCL 70.14 → 68.94,
+generation 69.57 → 70.20), and Tables 12, 14 and 15 utterance by utterance.
+
+### Three tables that do not reproduce
+
+The runs that Tables 3, 4 and 7 name are all committed and all load — they just
+yield different numbers. The cause is in the paper, not here: **it carries two
+number sets for the same runs.**
+
+| Configuration | Tables 4 / 7 | Tables 5 / 11 | This repo |
+|---|---|---|---|
+| adapted+proto, context + A — IEMOCAP W-F1 | 70.85 | 69.94 | **69.94** |
+| adapted+proto, context + A — MELD W-F1 | 65.87 | 63.99 | **63.99** |
+| adapted+proto, context + A/V — IEMOCAP W-F1 | 70.57 | 70.14 | **70.14** |
+| head only (frozen), context + A/V — IEMOCAP W-F1 | 66.73 | 67.63 | **67.63** |
+
+Table 8 makes it explicit. Its deltas are described as "ΔW-F1 of the seed-42
+runs" for the comparisons of Table 7, but they cannot be derived from Table 7's
+own columns — and they match this repository exactly. On Table 7's arithmetic
+prototypes alone *help* by 0.77 W-F1; on Table 8's they *hurt* by 1.39, and
+significantly. §5.3's prose follows Table 7, so the paper states both versions a
+paragraph apart.
+
+Table 3 is a third set again: its focal-loss row (69.96 / 68.99) is exactly what
+`gen__meld__aud_vis__seed42` scores, while the real focal run
+`t3__gen__meld__focal__seed42` scores 69.46 / 68.48.
+
+Figure 2's silhouettes come from separate single-seed runs, as
+`results/summary/geometry.json` and `scripts/figure3_geometry.py` already record;
+the direction and the qualitative claim hold in both.
+
+Full accounting, with every differing value: `AUDIT.md` and
+`audit/outputs/consistency_report.pdf`.
 
 ## A caution before copying numbers across
 

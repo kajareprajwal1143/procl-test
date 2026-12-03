@@ -72,8 +72,10 @@ https://affective-meld.github.io/ and IEMOCAP from https://sail.usc.edu/iemocap/
 
 IEMOCAP is licensed individually by USC SAIL, which does not permit
 redistribution, and the prompt files, source dialogues and baseline alignment
-inputs all quote its transcripts verbatim. **No file carrying an IEMOCAP
-transcript is published here.** Four things are therefore absent or redacted:
+inputs all quote its transcripts verbatim. **No IEMOCAP prompt or dataset file
+is published here.** Six analysis *outputs* do quote its utterance text, because
+appendix Tables 14 and 15 are tables of utterances; they are listed in
+`PAPER_ARTIFACTS.md` and in `AUDIT.md`, which records this as an open decision. Four things are therefore absent or redacted:
 
 | Withheld | What it was |
 |---|---|

@@ -71,3 +71,9 @@ qualitative/outputs/wins_*/*.pdf
 # The paper's figures are not distributed. Redraw them with figures/make_figure3.py
 # (reads results/summary/geometry.json, no GPU needed).
 figures/
+
+# The consistency audit's PDF IS tracked, deliberately, so the audit can be read
+# without running anything; its JSON input is tracked beside it. Regenerate with
+#   python scripts/verify_paper_tables.py --json audit/outputs/consistency_report.json
+#   python audit/make_consistency_pdf.py
+!audit/outputs/consistency_report.pdf
